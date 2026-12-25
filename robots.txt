@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://marimoisddong.github.io/play-ok/sitemap.xml
