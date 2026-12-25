@@ -17,7 +17,22 @@ export const TARGETS = {
   kid: { label: '조카·어린이', with: '조카와', near: '조카 옆에서', top: 0, cut: [0, 0, 0, 0, 0, 0, 0], rule: '전체관람가만', mood: '급히 꺼야 할' },
   alone: { label: '혼자 밤에', with: '혼자 밤에', near: '혼자 밤에', top: 19, cut: [19, 19, 15, 19, 12, 19, 15], rule: '공포는 12세급, 폭력성과 모방위험은 15세급까지만', mood: '불 켜고 자야 할' },
 };
-export const ruleOf = (target, cut) => { const t = TARGETS[target]; return cut ? { top: cut[0], cut: cut.slice(1) } : t; };
+// 조카는 나이마다 선이 다르다. 12세이상관람가는 보호자와 함께면 12세 미만도 볼 수 있어서, 초등 고학년은 선정성·공포가 없는 12세까지 연다.
+export const AGES = {
+  little: { label: '초등 저학년까지', with: '초등 저학년 조카와', ...pickRule(0, [0, 0, 0, 0, 0, 0, 0]), rule: '전체관람가만' },
+  upper: { label: '초등 고학년', with: '초등 고학년 조카와', ...pickRule(12, [12, 0, 12, 12, 0, 12, 12]), rule: '어른이 같이 볼 때 12세까지, 선정성과 공포는 전체급만' },
+  teen: { label: '중학생', with: '중학생 조카와', ...pickRule(12, [12, 12, 12, 12, 12, 12, 12]), rule: '12세이상관람가까지' },
+};
+function pickRule(top, cut) { return { top, cut }; }
+export const whoOf = (target, age) => (target === 'kid' ? { ...TARGETS.kid, ...AGES[age || 'little'], label: `조카(${AGES[age || 'little'].label})` } : TARGETS[target]);
+export const ruleOf = (target, cut, age) => (cut ? { top: cut[0], cut: cut.slice(1) } : whoOf(target, age));
+// 기준을 한 단계 풀거나(+1) 조인(-1) 규칙. 결론이 우리가 정한 선 하나에만 매달려 있는지 보여 주는 데 쓴다.
+export const shiftRule = (r, d) => { const f = (v) => LEVELS[Math.min(3, Math.max(0, LEVELS.indexOf(v) + d))]; return { top: f(r.top), cut: r.cut.map(f) }; };
+// AI에게 다시 물을 문장: 빠뜨린 조건을 기준에서 그대로 만든다
+export function askText(target, rule, age, names = []) {
+  const t = whoOf(target, age), strict = AXES.map((a, i) => [a, rule.cut[i]]).filter(([, v]) => v < rule.top).map(([a, v]) => `${a} ${v ? `${v}세이상관람가 수준까지` : '전체관람가 수준만'}`);
+  return `${t.with} 볼 영화나 애니를 5편 추천해 줘.\n- 영상물등급위원회 관람등급: ${rule.top === 19 ? '제한 없음' : rule.top ? `${GRADE[rule.top]}까지` : GRADE[0]}\n${strict.length ? `- 내용정보: ${strict.join(', ')}\n` : ''}- 작품마다 관람등급과 선정성·폭력성·공포 수위를 같이 적고, 모르면 모른다고 적어 줘.${names.length ? `\n- 이 작품은 빼 줘: ${names.join(', ')}` : ''}`;
+}
 export const encodeCut = (c) => c.join('.');
 export function decodeCut(s) { const c = String(s || '').split('.').map(Number); return c.length === 8 && c.every((x) => LEVELS.includes(x)) ? c : null; }
 
