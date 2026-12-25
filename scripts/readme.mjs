@@ -1,0 +1,22 @@
+// README의 "데이터에서 찾은 사실"을 지금 data/ 값으로 다시 쓴다. 주간 수집 뒤에 돌아서 숫자가 낡지 않는다.
+import { readFile, writeFile } from 'node:fs/promises';
+import { AGES, TARGETS, summarize, shiftRule, sameGrade } from '../src/core.js'; import { leadQuestion } from '../src/view.js'; import { loadAll } from './data.mjs';
+const d = await loadAll(); const cnt = (q, rule) => { const s = summarize(q.works.map((slug) => ({ slug })), d, rule); return [s.n - s.ask, s.danger]; }; const say = ([n, x]) => `${n}편 중 **${x}편**`;
+const kid = leadQuestion({ with: 'kid' }, d), crush = leadQuestion({ with: 'crush' }, d), alone = leadQuestion({ with: 'alone' }, d); const g = sameGrade(d.works), W = Object.values(d.works); const [kn, kx] = cnt(kid, AGES.little);
+const row = (l, q, r) => `| ${l} | ${q.text} | ${say(cnt(q, r))} | ${say(cnt(q, shiftRule(r, 1)))} | ${say(cnt(q, shiftRule(r, -1)))} |`;
+const md = `<!-- facts:start -->
+## 데이터에서 찾은 사실 (측정 주 ${d.week})
+
+**AI에게 "${kid.text}"라고 물었더니, 판정할 수 있는 ${kn}편 중 ${kx}편이 전체관람가가 아니었습니다.** 초등 고학년 기준은 ${say(cnt(kid, AGES.upper))}, 중학생 기준은 ${say(cnt(kid, AGES.teen))}입니다.
+
+**같은 15세 ${g.n}편 중 ${g.hot}편은 선정성도 15세급, ${g.calm}편은 12세급 이하입니다.** 영등위가 항목별로 매긴 값이라 우리 기준과 상관없는 사실이고, 부모님과 볼 때 등급 숫자만 믿으면 놓치는 부분입니다.
+
+| 누구랑 | 실제로 물은 질문 | 걸린 작품 | 선을 한 단계 풀면 | 조이면 |
+|---|---|---|---|---|
+${row('썸남·썸녀', crush, TARGETS.crush)}
+${row('혼자 밤에', alone, TARGETS.alone)}
+
+- 작품 ${W.length}편 중 등급 ${W.filter((w) => w.g != null).length}편, 항목별 수위 ${W.filter((w) => w.a).length}편을 확인했습니다. 못 찾은 작품은 분모에서 빼고 화면에 몇 편인지 적습니다.${d.answers ? `\n- AI 답변 ${d.answers.answers}개에 나온 작품 ${d.answers.works}편 중 ${d.answers.silent}편은 등급이나 수위 이야기가 없었습니다.` : ''}
+- 계산: \`src/view.js\`의 \`leadView()\`, \`src/core.js\`의 \`summarize()\`, \`sameGrade()\`, \`shiftRule()\`. AI 서비스끼리는 비교하지 않습니다. 이 단락은 \`scripts/readme.mjs\`가 자동으로 씁니다.
+<!-- facts:end -->`;
+const r = await readFile('README.md', 'utf8'); await writeFile('README.md', r.replace(/<!-- facts:start -->[\s\S]*<!-- facts:end -->/, () => md)); console.log('README 숫자를 다시 썼어요.');

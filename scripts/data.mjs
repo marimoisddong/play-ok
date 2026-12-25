@@ -7,7 +7,7 @@ export function shape(rankings, ratings, questions, answers = null) {
   const works = {};
   const put = (slug, name) => { if (works[slug]) return works[slug]; const r = ratings.works[slug] || {}; const latin = !/[가-힣]/.test(name); const n = r.title && latin ? `${r.title} (${name})` : name; const al = [...new Set([...(r.alias || []), r.title, name.replace(/\s*[(（].*?[)）]\s*/g, ' ').replace(/[〈〉]/g, '').trim(), latin ? name : null].filter((x) => x && x !== n))]; works[slug] = { n: n.replace(/[〈〉]/g, ''), ...(al.length ? { al } : {}), g: r.grade ?? null, a: r.axes || null, ...(r.src ? { s: r.src, u: r.url, d: r.date || null } : {}), ...(r.note ? { nt: r.note } : {}), c: [] }; return works[slug]; };
   const cats = CATS.map((c) => { const src = rankings.categories.find((x) => x.id === c.id); return { id: c.id, items: src.items.map((x) => { if (!NOT_WORK.has(x.name)) put(x.slug, x.name).c.push([c.id, x.rank]); return { rank: x.rank, slug: x.slug }; }) }; });
-  for (const [slug, r] of Object.entries(ratings.works)) if (!works[slug] && r.title) put(slug, r.name || r.title);
+  for (const [slug, r] of Object.entries(ratings.works)) if (!works[slug] && (r.name || r.title)) put(slug, r.name || r.title); // 순위에서 빠진 작품도 붙여 넣은 글에서는 계속 알아본다
   return { week: rankings.week, checkedAt: ratings.checkedAt, cats, works, questions: questions.items.map((q) => ({ ...q, works: q.works.filter((s) => works[s]) })), answers };
 }
 export async function loadAll() {

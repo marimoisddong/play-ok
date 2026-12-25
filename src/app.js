@@ -1,18 +1,19 @@
-import { CATS, TARGETS, ruleOf, encodeCut, decodeCut, readAnswer } from './core.js';
-import { factView, rankList, gradeGap, questionView, resultView, rulesView, errorView, ticketSvg } from './view.js';
+import { CATS, TARGETS, AGES, ruleOf, encodeCut, decodeCut, readAnswer } from './core.js';
+import { factView, leadView, rankList, gradeGap, questionView, resultView, rulesView, errorView, ticketSvg } from './view.js';
 
 const $ = (s) => document.querySelector(s);
 const ROOT = document.documentElement.dataset.root || './';
-const st = { root: ROOT, with: document.documentElement.dataset.with || 'kid', cat: document.documentElement.dataset.cat || 'korean', cut: null, more: false, found: null, shared: false };
+const st = { root: ROOT, with: document.documentElement.dataset.with || 'kid', age: 'little', cat: document.documentElement.dataset.cat || 'korean', cut: null, more: false, found: null, shared: false };
 let data = null, timer;
 function toast(m) { const t = $('#toast'); t.textContent = m; t.classList.add('on'); clearTimeout(timer); timer = setTimeout(() => t.classList.remove('on'), 2600); }
 function query() {
-  const p = [`with=${st.with}`]; if (st.cat !== 'korean') p.push(`cat=${st.cat}`); if (st.cut) p.push(`cut=${encodeCut(st.cut)}`);
+  const p = [`with=${st.with}`]; if (st.with === 'kid' && st.age !== 'little') p.push(`age=${st.age}`); if (st.cat !== 'korean') p.push(`cat=${st.cat}`); if (st.cut) p.push(`cut=${encodeCut(st.cut)}`);
   if (st.found?.length) p.push(`w=${st.found.filter((f) => f.slug).map((f) => encodeURIComponent(f.slug)).join(',')}`);
   return `?${p.join('&')}`;
 }
 function render() {
   if (!data) return;
+  $('#lead').innerHTML = leadView(st, data); $('#ages').hidden = st.with !== 'kid'; document.querySelectorAll('[name=age]').forEach((r) => { r.checked = r.value === st.age; });
   $('#fact').innerHTML = factView(st, data); $('#ranks').innerHTML = rankList(st, data); $('#gap').innerHTML = gradeGap(st, data); $('#qs').innerHTML = questionView(st, data); $('#cuts').innerHTML = rulesView(st);
   $('#result').hidden = !st.found; $('#result').innerHTML = st.found ? resultView(st, data) : '';
   document.querySelectorAll('[name=with]').forEach((r) => { r.checked = r.value === st.with; });
@@ -32,6 +33,7 @@ async function start() {
   const p = new URLSearchParams(location.search);
   if (Object.hasOwn(TARGETS, p.get('with') || '')) st.with = p.get('with');
   if (CATS.some((c) => c.id === p.get('cat'))) st.cat = p.get('cat');
+  if (Object.hasOwn(AGES, p.get('age') || '')) st.age = p.get('age');
   st.cut = decodeCut(p.get('cut'));
   if (p.get('w')) { const l = p.get('w').split(',').filter((s) => Object.hasOwn(data.works, s)).slice(0, 40); if (l.length) { st.found = l.map((slug) => ({ slug })); st.shared = true; } else toast('링크에 든 작품을 지금 자료에서 찾지 못했어요.'); }
   render(); if (pending) { pending = false; run(); }
@@ -52,6 +54,7 @@ const actions = {
   uncut() { st.cut = null; render(); $('#cuts select').focus(); },
   retry() { $('#result').innerHTML = '<p class="hint" role="status">다시 불러오는 중이에요.</p>'; start(); },
   sample() { if (!data) return toast('작품 자료를 불러온 뒤에 쓸 수 있어요.'); $('#text').value = EXAMPLE(data); run(); },
+  reask() { copy($('#asktext').textContent, '문장을 복사했어요. 쓰는 AI에 붙여 넣어 보세요.'); },
   share() { copy(shareUrl(), '결과 링크를 복사했어요.'); },
   async ticket() {
     try {
@@ -66,8 +69,9 @@ const actions = {
 document.addEventListener('click', (e) => { const b = e.target.closest('[data-act]'); if (b) actions[b.dataset.act]?.(); });
 document.addEventListener('change', (e) => {
   if (e.target.name === 'with') { st.with = e.target.value; st.cut = null; render(); }
+  if (e.target.name === 'age') { st.age = e.target.value; st.cut = null; render(); }
   if (e.target.id === 'cat') { st.cat = e.target.value; st.more = false; render(); $('#cat').focus(); }
-  if (e.target.dataset.cut) { const r = ruleOf(st.with, st.cut); const c = [r.top, ...r.cut]; c[+e.target.dataset.cut] = +e.target.value; st.cut = c; render(); $(`[data-cut="${e.target.dataset.cut}"]`).focus(); }
+  if (e.target.dataset.cut) { const r = ruleOf(st.with, st.cut, st.age); const c = [r.top, ...r.cut]; c[+e.target.dataset.cut] = +e.target.value; st.cut = c; render(); $(`[data-cut="${e.target.dataset.cut}"]`).focus(); }
 });
 $('#ask').addEventListener('submit', (e) => { e.preventDefault(); run(); });
 start();

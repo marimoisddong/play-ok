@@ -6,7 +6,7 @@
   "type": "module",
   "engines": { "node": ">=20" },
   "scripts": {
-    "fetch": "node scripts/fetch-genrank.mjs && node scripts/fetch-ratings.mjs",
+    "fetch": "node scripts/fetch-genrank.mjs && node scripts/fetch-ratings.mjs && node scripts/readme.mjs",
     "build": "node scripts/build.mjs",
     "test": "node --test test/*.test.mjs",
     "start": "npm run build && node scripts/serve.mjs"

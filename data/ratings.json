@@ -18,7 +18,8 @@
    "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2128452&mi=1090",
    "alias": [
     "스페이스 오디세이"
-   ]
+   ],
+   "name": "2001: 스페이스 오디세이"
   },
   "3-idiots-2": {
    "title": "세 얼간이",
@@ -35,7 +36,8 @@
    "src": "kmrb",
    "no": "2011-F385",
    "date": "2011-07-20",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=27921&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=27921&mi=1090",
+   "name": "3 Idiots"
   },
   "4월-이야기": {
    "grade": 12,
@@ -51,11 +53,13 @@
    "src": "kmrb",
    "no": "2013-MF00114",
    "date": "2013-04-15",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1004265&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1004265&mi=1090",
+   "name": "4월 이야기"
   },
   "5시부터-7시까지의-클레오": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "5시부터 7시까지의 클레오"
   },
   "7번방의-선물": {
    "grade": 15,
@@ -71,11 +75,13 @@
    "src": "kmrb",
    "no": "2012-F1003",
    "date": "2012-12-28",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=54202&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=54202&mi=1090",
+   "name": "7번방의 선물"
   },
   "7인의-사무라이": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "7인의 사무라이"
   },
   "8과-1-2": {
    "grade": 15,
@@ -91,13 +97,15 @@
    "src": "kmrb",
    "no": "2025-MF01675",
    "date": "2025-07-02",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2516840&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2516840&mi=1090",
+   "name": "8과 1/2"
   },
   "8월의-크리스마스": {
    "grade": 15,
    "src": "kobis",
    "date": "1998-01-24",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=19980036"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=19980036",
+   "name": "8월의 크리스마스"
   },
   "a-silent-voice-2": {
    "title": "목소리의 형태",
@@ -114,11 +122,13 @@
    "src": "kmrb",
    "no": "2017-MF00579",
    "date": "2017-03-29",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2015236&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2015236&mi=1090",
+   "name": "A Silent Voice"
   },
   "aria-the-animation": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "ARIA The ANIMATION"
   },
   "arrival-2016-film": {
    "grade": 12,
@@ -134,7 +144,8 @@
    "src": "kmrb",
    "no": "2016-MF02095",
    "date": "2016-12-19",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1191651&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1191651&mi=1090",
+   "name": "컨택트 (영화)"
   },
   "attack-on-titan-anime-series": {
    "grade": 19,
@@ -151,7 +162,8 @@
    "no": "2023-NFLX-00857",
    "date": "20231031",
    "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=ORS&rcvNo=2422&mi=1094",
-   "note": "자체등급분류 4건 중 4건의 등급 기준"
+   "note": "자체등급분류 4건 중 4건의 등급 기준",
+   "name": "진격의 거인 (애니메이션)"
   },
   "audition-1999-film": {
    "grade": 19,
@@ -167,7 +179,8 @@
    "src": "kmrb",
    "no": "2022-MF02477",
    "date": "2022-10-05",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2342816&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2342816&mi=1090",
+   "name": "오디션"
   },
   "bluey-2": {
    "title": "블루이",
@@ -185,7 +198,8 @@
    "no": "2026-DISN-31990",
    "date": "20261215",
    "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=ORS&rcvNo=32981&mi=1094",
-   "note": "자체등급분류 17건 중 17건의 등급 기준"
+   "note": "자체등급분류 17건 중 17건의 등급 기준",
+   "name": "Bluey"
   },
   "code-geass-2": {
    "title": "코드 기아스",
@@ -203,12 +217,14 @@
    "no": "2018-MF00688",
    "date": "2018-04-11",
    "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2085237&mi=1090",
-   "note": "극장 총집편 1편 기준"
+   "note": "극장 총집편 1편 기준",
+   "name": "Code Geass"
   },
   "cowboy-bebop-2": {
    "grade": null,
    "title": "카우보이 비밥",
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "Cowboy Bebop"
   },
   "e-t": {
    "grade": 0,
@@ -227,11 +243,13 @@
    "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2515119&mi=1090",
    "alias": [
     "이티"
-   ]
+   ],
+   "name": "E.T."
   },
   "firefly-wedding": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "Firefly Wedding"
   },
   "fool-night": {
    "title": "풀 나이트",
@@ -249,7 +267,8 @@
    "no": "2026-NFLX-07132",
    "date": "20261119",
    "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=ORS&rcvNo=31861&mi=1094",
-   "note": "자체등급분류 1건 중 1건의 등급 기준"
+   "note": "자체등급분류 1건 중 1건의 등급 기준",
+   "name": "Fool Night"
   },
   "gone-girl-2014-film": {
    "grade": 19,
@@ -265,24 +284,28 @@
    "src": "kmrb",
    "no": "2014-MF01043",
    "date": "2014-09-24",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1061436&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1061436&mi=1090",
+   "name": "나를 찾아줘 (영화)"
   },
   "good-bye-lenin": {
    "title": "굿바이 레닌",
    "grade": 12,
    "src": "kobis",
    "date": "2003-10-24",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20030128"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20030128",
+   "name": "Good Bye, Lenin!"
   },
   "hausu-1977-film": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "하우스 (영화)"
   },
   "identity-2003-film": {
    "grade": 15,
    "src": "kobis",
    "date": "2003-10-31",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20030247"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20030247",
+   "name": "아이덴티티 (영화)"
   },
   "inception-2": {
    "title": "인셉션",
@@ -299,7 +322,8 @@
    "src": "kmrb",
    "no": "2010-F272",
    "date": "2010-07-05",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=18407&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=18407&mi=1090",
+   "name": "Inception"
   },
   "it-comes-2018-film": {
    "grade": 15,
@@ -315,7 +339,8 @@
    "src": "kmrb",
    "no": "2019-MF01836",
    "date": "2019-08-28",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2170674&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2170674&mi=1090",
+   "name": "온다 (영화)"
   },
   "jojo-s-bizarre-adventure-steel-ball-run-anime": {
    "grade": 19,
@@ -332,22 +357,26 @@
    "no": "2026-NFLX-07430",
    "date": "20261127",
    "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=ORS&rcvNo=32268&mi=1094",
-   "note": "자체등급분류 12건 중 12건의 등급 기준"
+   "note": "자체등급분류 12건 중 12건의 등급 기준",
+   "name": "스틸 볼 런: 죠죠의 기묘한 모험"
   },
   "la-dolce-vita-2": {
    "grade": null,
    "title": "달콤한 인생",
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "La Dolce Vita"
   },
   "m-2": {
    "grade": null,
    "title": "엠",
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "M"
   },
   "man-with-a-movie-camera-2": {
    "grade": null,
    "title": "카메라를 든 사나이",
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "Man with a Movie Camera"
   },
   "neon-genesis-evangelion": {
    "title": "신세기 에반게리온",
@@ -364,11 +393,13 @@
    "src": "kmrb",
    "no": "2019-MF01041",
    "date": "2019-05-29",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2153240&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2153240&mi=1090",
+   "name": "Neon Genesis Evangelion"
   },
   "odd-taxi-anime-series": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "오드 택시"
   },
   "one-piece-anime-series": {
    "grade": 15,
@@ -385,7 +416,8 @@
    "no": "2026-NFLX-07886",
    "date": "20261215",
    "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=ORS&rcvNo=33031&mi=1094",
-   "note": "자체등급분류 50건 중 48건의 등급 기준"
+   "note": "자체등급분류 50건 중 48건의 등급 기준",
+   "name": "원피스 (애니메이션)"
   },
   "pororo-the-little-penguin-animated-series": {
    "grade": 0,
@@ -402,7 +434,8 @@
    "no": "2024-NFLX-01132",
    "date": "20240703",
    "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=ORS&rcvNo=7391&mi=1094",
-   "note": "자체등급분류 3건 중 3건의 등급 기준"
+   "note": "자체등급분류 3건 중 3건의 등급 기준",
+   "name": "뽀로로 (애니메이션)"
   },
   "portrait-of-a-lady-on-fire-2": {
    "title": "타오르는 여인의 초상",
@@ -419,7 +452,8 @@
    "src": "kmrb",
    "no": "2019-MF02573",
    "date": "2019-12-11",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2186608&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2186608&mi=1090",
+   "name": "Portrait of a Lady on Fire"
   },
   "shutter-island-2010-film": {
    "grade": 15,
@@ -435,16 +469,19 @@
    "src": "kmrb",
    "no": "2010-F54",
    "date": "2010-02-16",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=14459&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=14459&mi=1090",
+   "name": "셔터 아일랜드 (영화)"
   },
   "steins-gate-2": {
    "grade": null,
    "title": "슈타인즈 게이트",
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "Steins;Gate"
   },
   "tayo-the-little-bus-animated-series": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "꼬마버스 타요"
   },
   "the-400-blows-2": {
    "title": "400번의 구타",
@@ -461,7 +498,8 @@
    "src": "kmrb",
    "no": "2016-MF00516",
    "date": "2016-04-07",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1137015&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1137015&mi=1090",
+   "name": "The 400 Blows"
   },
   "the-apothecary-diaries-season-3-anime": {
    "grade": 15,
@@ -478,7 +516,8 @@
    "no": "2026-NFLX-07840",
    "date": "20261212",
    "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=ORS&rcvNo=32936&mi=1094",
-   "note": "자체등급분류 12건 중 12건의 등급 기준"
+   "note": "자체등급분류 12건 중 12건의 등급 기준",
+   "name": "약사의 혼잣말 3기"
   },
   "the-further-mis-adventures-of-cliff-booth": {
    "title": "클리프 부스의 더 뻔뻔한 모험",
@@ -495,7 +534,8 @@
    "src": "kmrb",
    "no": "2026-MF03318",
    "date": "2026-11-23",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2605730&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2605730&mi=1090",
+   "name": "The Further Mis-Adventures of Cliff Booth"
   },
   "the-matrix": {
    "title": "매트릭스",
@@ -512,7 +552,8 @@
    "src": "kmrb",
    "no": "2016-MF01318",
    "date": "2016-08-31",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1171243&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1171243&mi=1090",
+   "name": "The Matrix"
   },
   "the-odyssey-2026년-영화": {
    "title": "오디세이",
@@ -529,13 +570,15 @@
    "src": "kmrb",
    "no": "2026-MF01991",
    "date": "2026-07-08",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2577363&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2577363&mi=1090",
+   "name": "The Odyssey (2026년 영화)"
   },
   "the-prestige-2006-film": {
    "grade": 15,
    "src": "kobis",
    "date": "2006-11-02",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20060340"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20060340",
+   "name": "프레스티지 (영화)"
   },
   "the-seventh-seal-2": {
    "title": "제7의 봉인",
@@ -552,7 +595,8 @@
    "src": "kmrb",
    "no": "2012-F266",
    "date": "2012-04-17",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=39277&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=39277&mi=1090",
+   "name": "The Seventh Seal"
   },
   "toy-story-5-2": {
    "title": "토이 스토리 5",
@@ -569,11 +613,13 @@
    "src": "kmrb",
    "no": "2026-MF01628",
    "date": "2026-06-08",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2575113&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2575113&mi=1090",
+   "name": "Toy Story 5"
   },
   "working": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "WORKING!!"
   },
   "가구야-공주-이야기": {
    "grade": 0,
@@ -589,7 +635,8 @@
    "src": "kmrb",
    "no": "2014-MF00471",
    "date": "2014-04-30",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1041311&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1041311&mi=1090",
+   "name": "가구야 공주 이야기"
   },
   "가난한-것들": {
    "grade": 19,
@@ -608,7 +655,8 @@
    "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2404239&mi=1090",
    "alias": [
     "가여운 것들"
-   ]
+   ],
+   "name": "가난한 것들"
   },
   "가능한-사랑": {
    "grade": 19,
@@ -624,7 +672,8 @@
    "src": "kmrb",
    "no": "2026-MF02627",
    "date": "2026-09-09",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2591659&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2591659&mi=1090",
+   "name": "가능한 사랑"
   },
   "가장-따뜻한-색-블루": {
    "grade": 19,
@@ -640,7 +689,8 @@
    "src": "kmrb",
    "no": "2013-MF00875",
    "date": "2013-11-30",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1026439&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1026439&mi=1090",
+   "name": "가장 따뜻한 색, 블루"
   },
   "가장-보통의-연애": {
    "title": "가장 보통의 연애",
@@ -665,11 +715,13 @@
    "alias": [
     "강철의 연금술사"
    ],
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "강철의 연금술사: BROTHERHOOD"
   },
   "거꾸로-가는-남자-프랑스-영화": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "거꾸로 가는 남자 (프랑스 영화)"
   },
   "건축학개론": {
    "grade": 12,
@@ -685,7 +737,8 @@
    "src": "kmrb",
    "no": "2012-F177",
    "date": "2012-03-12",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=37380&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=37380&mi=1090",
+   "name": "건축학개론"
   },
   "걸어도-걸어도": {
    "grade": 0,
@@ -701,17 +754,20 @@
    "src": "kmrb",
    "no": "2009-F187",
    "date": "2009-06-04",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=9541&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=9541&mi=1090",
+   "name": "걸어도 걸어도"
   },
   "검은-물-밑에서": {
    "grade": 12,
    "src": "kobis",
    "date": "2003-02-21",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20020017"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20020017",
+   "name": "검은 물 밑에서"
   },
   "게임의-규칙": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "게임의 규칙"
   },
   "겟-아웃": {
    "title": "겟 아웃",
@@ -763,7 +819,8 @@
    "src": "kmrb",
    "no": "2019-MF02288",
    "date": "2019-11-04",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2179097&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2179097&mi=1090",
+   "name": "겨울왕국 2"
   },
   "경계선": {
    "grade": 19,
@@ -779,7 +836,44 @@
    "src": "kmrb",
    "no": "2019-MF01774",
    "date": "2019-08-26",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2168069&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2168069&mi=1090",
+   "name": "경계선"
+  },
+  "경주기행": {
+   "title": "경주기행",
+   "name": "경주기행",
+   "grade": 15,
+   "axes": [
+    15,
+    0,
+    15,
+    15,
+    15,
+    15,
+    15
+   ],
+   "src": "kmrb",
+   "no": "2026-MF02118",
+   "date": "2026-07-21",
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2584136&mi=1090"
+  },
+  "고양이를-빌려드립니다": {
+   "title": "고양이를 빌려드립니다",
+   "name": "고양이를 빌려드립니다",
+   "grade": 12,
+   "axes": [
+    0,
+    12,
+    0,
+    12,
+    0,
+    0,
+    0
+   ],
+   "src": "kmrb",
+   "no": "2012-F956",
+   "date": "2012-12-07",
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=52678&mi=1090"
   },
   "곡성": {
    "grade": 15,
@@ -795,7 +889,8 @@
    "src": "kmrb",
    "no": "2016-MF00406",
    "date": "2016-03-22",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1139905&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1139905&mi=1090",
+   "name": "곡성"
   },
   "곤지암-2018년-영화": {
    "grade": 15,
@@ -811,13 +906,15 @@
    "src": "kmrb",
    "no": "2018-MF00293",
    "date": "2018-02-14",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2073069&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2073069&mi=1090",
+   "name": "곤지암 (2018년 영화)"
   },
   "공각기동대-1995년-애니메이션-영화": {
    "grade": 12,
    "src": "kobis",
    "date": "2002-04-12",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20020102"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20020102",
+   "name": "공각기동대 (1995년 애니메이션 영화)"
   },
   "과속스캔들": {
    "title": "과속스캔들",
@@ -842,13 +939,15 @@
    "src": "kmrb",
    "no": "2012-F610",
    "date": "2012-08-29",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=44755&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=44755&mi=1090",
+   "name": "광해, 왕이 된 남자"
   },
   "괴물": {
    "grade": 12,
    "src": "kobis",
    "date": "2006-07-27",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20060151"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20060151",
+   "name": "괴물"
   },
   "국보-2025년-일본-영화": {
    "grade": 15,
@@ -864,7 +963,8 @@
    "src": "kmrb",
    "no": "2025-MF02612",
    "date": "2025-10-10",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2533214&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2533214&mi=1090",
+   "name": "국보 (2025년 일본 영화)"
   },
   "국제시장": {
    "grade": 12,
@@ -880,7 +980,8 @@
    "src": "kmrb",
    "no": "2014-MF01246",
    "date": "2014-11-14",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1063950&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1063950&mi=1090",
+   "name": "국제시장"
   },
   "귀멸의-칼날-애니메이션": {
    "grade": 19,
@@ -900,13 +1001,15 @@
    "note": "자체등급분류 13건 중 9건의 등급 기준",
    "alias": [
     "귀멸의 칼날"
-   ]
+   ],
+   "name": "귀멸의 칼날 (애니메이션)"
   },
   "귀여운-여인": {
    "grade": 19,
    "src": "kobis",
    "date": "1990-09-15",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=19900293"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=19900293",
+   "name": "귀여운 여인"
   },
   "그것만이-내-세상": {
    "title": "그것만이 내 세상",
@@ -925,6 +1028,24 @@
    "date": "2017-12-26",
    "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2048928&mi=1090",
    "name": "그것만이 내 세상"
+  },
+  "그대-별처럼": {
+   "title": "그대, 별처럼",
+   "name": "그대, 별처럼",
+   "grade": 15,
+   "axes": [
+    15,
+    12,
+    12,
+    12,
+    12,
+    15,
+    15
+   ],
+   "src": "kmrb",
+   "no": "2026-MF02828",
+   "date": "2026-09-29",
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2596294&mi=1090"
   },
   "그대들은-어떻게-살-것인가": {
    "title": "그대들은 어떻게 살 것인가",
@@ -951,7 +1072,8 @@
    "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20130252",
    "alias": [
     "그랑블루"
-   ]
+   ],
+   "name": "그랑 블루"
   },
   "그렇게-아버지가-된다": {
    "grade": 0,
@@ -967,7 +1089,8 @@
    "src": "kmrb",
    "no": "2013-MF00836",
    "date": "2013-11-21",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1027157&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1027157&mi=1090",
+   "name": "그렇게 아버지가 된다"
   },
   "그린-북": {
    "title": "그린 북",
@@ -1019,7 +1142,8 @@
    "src": "kmrb",
    "no": "2025-MF01880",
    "date": "2025-07-22",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2520210&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2520210&mi=1090",
+   "name": "극장판 귀멸의 칼날: 무한성편"
   },
   "극장판-귀멸의-칼날-무한열차편": {
    "grade": 15,
@@ -1035,7 +1159,8 @@
    "src": "kmrb",
    "no": "2020-MF02752",
    "date": "2020-11-25",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2232091&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2232091&mi=1090",
+   "name": "극장판 귀멸의 칼날: 무한열차편"
   },
   "극장판-스파이-패밀리-코드-화이트": {
    "title": "극장판 스파이 패밀리 코드: 화이트",
@@ -1087,7 +1212,8 @@
    "src": "kmrb",
    "no": "2026-MF03215",
    "date": "2026-11-11",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2603267&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2603267&mi=1090",
+   "name": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스"
   },
   "극장판-체인소-맨-레제편": {
    "title": "극장판 체인소 맨: 레제편",
@@ -1121,7 +1247,8 @@
    "src": "kmrb",
    "no": "2026-MF02424",
    "date": "2026-08-19",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2588118&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2588118&mi=1090",
+   "name": "극장판 치이카와: 인어 섬의 비밀"
   },
   "극한직업": {
    "grade": 15,
@@ -1137,13 +1264,15 @@
    "src": "kmrb",
    "no": "2018-MF02462",
    "date": "2018-12-24",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2127295&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2127295&mi=1090",
+   "name": "극한직업"
   },
   "기담": {
    "grade": 15,
    "src": "kobis",
    "date": "2007-08-01",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20070262"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20070262",
+   "name": "기담"
   },
   "기묘한-가족": {
    "title": "기묘한 가족",
@@ -1177,7 +1306,8 @@
    "src": "kmrb",
    "no": "2019-MF00595",
    "date": "2019-04-01",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2144743&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2144743&mi=1090",
+   "name": "기생충"
   },
   "기적": {
    "title": "기적",
@@ -1211,7 +1341,8 @@
    "src": "kmrb",
    "no": "2021-MF01422",
    "date": "2021-06-01",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2259282&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2259282&mi=1090",
+   "name": "꽃다발 같은 사랑을 했다"
   },
   "끝까지-간다-2014년-영화": {
    "grade": 15,
@@ -1227,7 +1358,8 @@
    "src": "kmrb",
    "no": "2014-MF00423",
    "date": "2014-04-18",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1037917&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1037917&mi=1090",
+   "name": "끝까지 간다 (2014년 영화)"
   },
   "나는-내일-어제의-너와-만난다": {
    "grade": 12,
@@ -1243,11 +1375,13 @@
    "src": "kmrb",
    "no": "2017-MF00693",
    "date": "2017-04-17",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2018543&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2018543&mi=1090",
+   "name": "나는 내일, 어제의 너와 만난다"
   },
   "나만이-없는-거리": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "나만이 없는 거리"
   },
   "나의-소녀시대": {
    "grade": 15,
@@ -1263,7 +1397,26 @@
    "src": "kmrb",
    "no": "2016-MF00573",
    "date": "2016-04-15",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1145540&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1145540&mi=1090",
+   "name": "나의 소녀시대"
+  },
+  "나이트-크롤러": {
+   "title": "나이트 크롤러",
+   "name": "나이트 크롤러",
+   "grade": 19,
+   "axes": [
+    19,
+    12,
+    19,
+    15,
+    19,
+    0,
+    19
+   ],
+   "src": "kmrb",
+   "no": "2015-MF00141",
+   "date": "2015-01-31",
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1076135&mi=1090"
   },
   "나츠메-우인장": {
    "grade": 12,
@@ -1280,7 +1433,8 @@
    "no": "2025-NFLX-02234",
    "date": "20251002",
    "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=ORS&rcvNo=17756&mi=1094",
-   "note": "자체등급분류 13건 중 13건의 등급 기준"
+   "note": "자체등급분류 13건 중 13건의 등급 기준",
+   "name": "나츠메 우인장"
   },
   "날씨의-아이": {
    "title": "날씨의 아이",
@@ -1300,23 +1454,44 @@
    "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2177608&mi=1090",
    "name": "날씨의 아이"
   },
+  "남은-인생-10년": {
+   "title": "남은 인생 10년",
+   "name": "남은 인생 10년",
+   "grade": 12,
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    12,
+    12
+   ],
+   "src": "kmrb",
+   "no": "2023-MF01259",
+   "date": "2023-05-02",
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2379521&mi=1090"
+  },
   "내-머리-속의-지우개": {
    "grade": 12,
    "src": "kobis",
    "date": "2004-11-05",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20040673"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20040673",
+   "name": "내 머리 속의 지우개"
   },
   "내가-널-사랑할-수-없는-10가지-이유": {
    "grade": 12,
    "src": "kobis",
    "date": "해당정보없음",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=19998488"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=19998488",
+   "name": "내가 널 사랑할 수 없는 10가지 이유"
   },
   "냉정과-열정-사이-2001년-영화": {
    "grade": 15,
    "src": "kobis",
    "date": "2003-10-10",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20070458"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20070458",
+   "name": "냉정과 열정 사이 (2001년 영화)"
   },
   "너의-결혼식": {
    "title": "너의 결혼식",
@@ -1350,7 +1525,8 @@
    "src": "kmrb",
    "no": "2016-MF01960",
    "date": "2016-12-05",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1188119&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1188119&mi=1090",
+   "name": "너의 이름은. (2016년 애니메이션 영화)"
   },
   "너의-췌장을-먹고-싶어": {
    "grade": 12,
@@ -1366,7 +1542,8 @@
    "src": "kmrb",
    "no": "2018-MF02041",
    "date": "2018-10-24",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2118336&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2118336&mi=1090",
+   "name": "너의 췌장을 먹고 싶어"
   },
   "넘버원": {
    "title": "넘버원",
@@ -1400,11 +1577,13 @@
    "src": "kmrb",
    "no": "2025-MF02880",
    "date": "2025-11-04",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2539416&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2539416&mi=1090",
+   "name": "네 멋대로 해라"
   },
   "노로이": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "노로이"
   },
   "노스페라투": {
    "grade": 19,
@@ -1420,7 +1599,8 @@
    "src": "kmrb",
    "no": "2024-MF02744",
    "date": "2024-10-21",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2449116&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2449116&mi=1090",
+   "name": "노스페라투"
   },
   "노인을-위한-나라는-없다": {
    "grade": 19,
@@ -1436,7 +1616,8 @@
    "src": "kmrb",
    "no": "2018-MF00620",
    "date": "2018-04-04",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2083410&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2083410&mi=1090",
+   "name": "노인을 위한 나라는 없다"
   },
   "노트북": {
    "title": "노트북",
@@ -1470,17 +1651,20 @@
    "src": "kmrb",
    "no": "2017-MF00917",
    "date": "2017-05-24",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2023441&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2023441&mi=1090",
+   "name": "노팅힐"
   },
   "녹차의-맛": {
    "grade": 12,
    "src": "kobis",
    "date": "2006-11-23",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20060330"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20060330",
+   "name": "녹차의 맛"
   },
   "논논비요리": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "논논비요리"
   },
   "늑대아이": {
    "grade": 0,
@@ -1496,7 +1680,8 @@
    "src": "kmrb",
    "no": "2012-F509",
    "date": "2012-07-23",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=42424&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=42424&mi=1090",
+   "name": "늑대아이"
   },
   "니모를-찾아서": {
    "title": "니모를 찾아서",
@@ -1520,7 +1705,8 @@
    "grade": 12,
    "src": "kobis",
    "date": "2007-08-15",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20070353"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20070353",
+   "name": "다만 널 사랑하고 있어"
   },
   "다크-나이트": {
    "grade": 15,
@@ -1536,7 +1722,8 @@
    "src": "kmrb",
    "no": "2017-MF01031",
    "date": "2017-06-14",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2029689&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2029689&mi=1090",
+   "name": "다크 나이트"
   },
   "달려라-로라": {
    "grade": 15,
@@ -1545,7 +1732,8 @@
    "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=19990179",
    "alias": [
     "롤라 런"
-   ]
+   ],
+   "name": "달려라 로라"
   },
   "담보": {
    "title": "담보",
@@ -1579,7 +1767,8 @@
    "src": "kmrb",
    "no": "2010-F193",
    "date": "2010-05-13",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=16742&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=16742&mi=1090",
+   "name": "대부"
   },
   "더-퍼스트-슬램덩크-애니메이션-영화": {
    "grade": 12,
@@ -1595,7 +1784,8 @@
    "src": "kmrb",
    "no": "2022-MF03214",
    "date": "2022-12-14",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2351386&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2351386&mi=1090",
+   "name": "더 퍼스트 슬램덩크 (애니메이션 영화)"
   },
   "더-프로포절": {
    "grade": 15,
@@ -1614,18 +1804,39 @@
    "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=9495&mi=1090",
    "alias": [
     "프로포즈"
-   ]
+   ],
+   "name": "더 프로포절"
   },
   "데스노트-애니메이션": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "데스노트 (애니메이션)"
   },
   "데어-윌-비-블러드": {
    "grade": 15,
    "src": "kmrb",
    "no": "2008-F80",
    "date": "2008-02-18",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2686&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2686&mi=1090",
+   "name": "데어 윌 비 블러드"
+  },
+  "도그-스타-마지막-희망": {
+   "title": "도그 스타: 마지막 희망",
+   "name": "도그 스타: 마지막 희망",
+   "grade": 15,
+   "axes": [
+    15,
+    12,
+    15,
+    15,
+    15,
+    15,
+    0
+   ],
+   "src": "kmrb",
+   "no": "2026-MF02371",
+   "date": "2026-08-12",
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2587727&mi=1090"
   },
   "도둑들": {
    "grade": 15,
@@ -1641,7 +1852,8 @@
    "src": "kmrb",
    "no": "2012-F468",
    "date": "2012-07-07",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=44493&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=44493&mi=1090",
+   "name": "도둑들"
   },
   "도라에몽-스탠바이미-2": {
    "title": "도라에몽: 스탠바이미 2",
@@ -1676,7 +1888,8 @@
    "no": "2026-DISN-21655",
    "date": "20261213",
    "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=ORS&rcvNo=32976&mi=1094",
-   "note": "자체등급분류 12건 중 12건의 등급 기준"
+   "note": "자체등급분류 12건 중 12건의 등급 기준",
+   "name": "도쿄 리벤저스 삼천전쟁편"
   },
   "독전": {
    "title": "독전",
@@ -1710,7 +1923,8 @@
    "src": "kmrb",
    "no": "2014-MF00895",
    "date": "2014-08-12",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1056436&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1056436&mi=1090",
+   "name": "동경 이야기"
   },
   "돼지의-왕": {
    "grade": 19,
@@ -1726,7 +1940,8 @@
    "src": "kmrb",
    "no": "2011-F580",
    "date": "2011-10-13",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=30941&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=30941&mi=1090",
+   "name": "돼지의 왕"
   },
   "듄-파트-3": {
    "grade": 12,
@@ -1742,7 +1957,8 @@
    "src": "kmrb",
    "no": "2026-MF03317",
    "date": "2026-11-23",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2605106&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2605106&mi=1090",
+   "name": "듄: 파트 3"
   },
   "드라이브-마이-카": {
    "title": "드라이브 마이 카",
@@ -1816,7 +2032,8 @@
   },
   "라쇼몽": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "라쇼몽"
   },
   "라이온-킹": {
    "grade": 0,
@@ -1832,7 +2049,8 @@
    "src": "kmrb",
    "no": "2024-MF02352",
    "date": "2024-09-04",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2465036&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2465036&mi=1090",
+   "name": "라이온 킹"
   },
   "러브-액츄얼리": {
    "grade": 15,
@@ -1848,7 +2066,8 @@
    "src": "kmrb",
    "no": "2013-MF00921",
    "date": "2013-12-09",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1028996&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1028996&mi=1090",
+   "name": "러브 액츄얼리"
   },
   "러브레터-1995년-영화": {
    "grade": 0,
@@ -1864,7 +2083,8 @@
    "src": "kmrb",
    "no": "2024-MF03209",
    "date": "2024-12-02",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2482146&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2482146&mi=1090",
+   "name": "러브레터 (1995년 영화)"
   },
   "레옹": {
    "grade": 19,
@@ -1880,7 +2100,29 @@
    "src": "kmrb",
    "no": "2013-MF00070",
    "date": "2013-03-29",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1002234&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1002234&mi=1090",
+   "name": "레옹"
+  },
+  "레이-건": {
+   "title": "레이 건",
+   "name": "레이 건",
+   "grade": 12,
+   "axes": [
+    12,
+    12,
+    12,
+    12,
+    0,
+    12,
+    12
+   ],
+   "src": "kmrb",
+   "no": "2026-MF03298",
+   "date": "2026-11-18",
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2605735&mi=1090",
+   "alias": [
+    "Ray Gunn"
+   ]
   },
   "레이더스": {
    "grade": 0,
@@ -1890,7 +2132,8 @@
    "alias": [
     "인디아나 존스: 레이더스",
     "레이더스: 잃어버린 성궤"
-   ]
+   ],
+   "name": "레이더스"
   },
   "로마-roma-2018": {
    "grade": 15,
@@ -1906,7 +2149,8 @@
    "src": "kmrb",
    "no": "2018-MF02313",
    "date": "2018-11-28",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2124733&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2124733&mi=1090",
+   "name": "로마 (Roma, 2018)"
   },
   "리틀-포레스트": {
    "grade": 0,
@@ -1922,7 +2166,8 @@
    "src": "kmrb",
    "no": "2018-MF00245",
    "date": "2018-02-07",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2070675&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2070675&mi=1090",
+   "name": "리틀 포레스트"
   },
   "리틀-포레스트-2014년-일본-영화": {
    "grade": 12,
@@ -1939,7 +2184,8 @@
    "no": "2015-MF00068",
    "date": "2015-01-16",
    "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1074085&mi=1090",
-   "note": "여름과 가을 편 기준"
+   "note": "여름과 가을 편 기준",
+   "name": "리틀 포레스트 (2014년 일본 영화)"
   },
   "리틀-포레스트-겨울과-봄-2015년-일본-영화": {
    "grade": 12,
@@ -1955,7 +2201,8 @@
    "src": "kmrb",
    "no": "2015-MF00446",
    "date": "2015-04-16",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1086753&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1086753&mi=1090",
+   "name": "리틀 포레스트: 겨울과 봄 (2015년 일본 영화)"
   },
   "리틀-포레스트-여름과-가을-2014년-일본-영화": {
    "grade": 12,
@@ -1971,11 +2218,13 @@
    "src": "kmrb",
    "no": "2015-MF00068",
    "date": "2015-01-16",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1074085&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1074085&mi=1090",
+   "name": "리틀 포레스트: 여름과 가을 (2014년 일본 영화)"
   },
   "링": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "링"
   },
   "마녀": {
    "title": "마녀",
@@ -1999,13 +2248,15 @@
    "grade": 0,
    "src": "kobis",
    "date": "2007-11-22",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20070602"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20070602",
+   "name": "마녀 배달부 키키"
   },
   "마농의-샘-2부": {
    "grade": 12,
    "src": "kobis",
    "date": "해당정보없음",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=19868165"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=19868165",
+   "name": "마농의 샘 2부"
   },
   "마담-프루스트의-비밀정원": {
    "grade": 0,
@@ -2021,7 +2272,8 @@
    "src": "kmrb",
    "no": "2014-MF00546",
    "date": "2014-05-19",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1047201&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1047201&mi=1090",
+   "name": "마담 프루스트의 비밀정원"
   },
   "마당을-나온-암탉": {
    "grade": 0,
@@ -2037,7 +2289,8 @@
    "src": "kmrb",
    "no": "2011-F311",
    "date": "2011-06-15",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=26823&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=26823&mi=1090",
+   "name": "마당을 나온 암탉"
   },
   "마루-밑-아리에티": {
    "title": "마루 밑 아리에티",
@@ -2107,7 +2360,26 @@
    "src": "kmrb",
    "no": "2015-MF00462",
    "date": "2015-04-22",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1086350&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1086350&mi=1090",
+   "name": "매드맥스: 분노의 도로"
+  },
+  "머지않아-이별입니다": {
+   "title": "머지않아, 이별입니다",
+   "name": "머지않아, 이별입니다",
+   "grade": 12,
+   "axes": [
+    12,
+    0,
+    0,
+    0,
+    0,
+    12,
+    0
+   ],
+   "src": "kmrb",
+   "no": "2026-MF02019",
+   "date": "2026-07-13",
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2582224&mi=1090"
   },
   "멀홀랜드-드라이브": {
    "grade": 19,
@@ -2123,7 +2395,8 @@
    "src": "kmrb",
    "no": "2017-MF01674",
    "date": "2017-09-20",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2045629&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2045629&mi=1090",
+   "name": "멀홀랜드 드라이브"
   },
   "메멘토": {
    "grade": 15,
@@ -2139,7 +2412,8 @@
    "src": "kmrb",
    "no": "2014-MF01083",
    "date": "2014-10-07",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1060829&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1060829&mi=1090",
+   "name": "메멘토"
   },
   "명량": {
    "grade": 15,
@@ -2155,7 +2429,8 @@
    "src": "kmrb",
    "no": "2014-MF00753",
    "date": "2014-07-10",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1052138&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1052138&mi=1090",
+   "name": "명량"
   },
   "모노노케-히메": {
    "grade": 0,
@@ -2164,7 +2439,8 @@
    "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20030047",
    "alias": [
     "원령공주"
-   ]
+   ],
+   "name": "모노노케 히메"
   },
   "모아나": {
    "grade": 0,
@@ -2180,7 +2456,8 @@
    "src": "kmrb",
    "no": "2017-MF00001",
    "date": "2017-01-02",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1186186&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1186186&mi=1090",
+   "name": "모아나"
   },
   "모아나-2": {
    "title": "모아나 2",
@@ -2238,7 +2515,8 @@
   },
   "뮌헨-전쟁의-위기": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "뮌헨: 전쟁의 위기"
   },
   "미나리": {
    "title": "미나리",
@@ -2260,7 +2538,8 @@
   },
   "미녀와-야수-la-belle-et-la-bête-1946-film": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "미녀와 야수 (1946)"
   },
   "미드나잇-인-파리": {
    "title": "미드나잇 인 파리",
@@ -2330,20 +2609,23 @@
    "src": "kmrb",
    "no": "2026-MF03072",
    "date": "2026-10-28",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2601836&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2601836&mi=1090",
+   "name": "미션 산타"
   },
   "미첼-가와-세계-전쟁": {
    "grade": null,
    "alias": [
     "미첼 가족과 기계 전쟁"
    ],
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "미첼 가와 세계 전쟁"
   },
   "밀양": {
    "grade": 15,
    "src": "kobis",
    "date": "2007-05-23",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20070115"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20070115",
+   "name": "밀양"
   },
   "바닷마을-다이어리": {
    "grade": 12,
@@ -2359,11 +2641,13 @@
    "src": "kmrb",
    "no": "2015-MF01310",
    "date": "2015-10-30",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1113877&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1113877&mi=1090",
+   "name": "바닷마을 다이어리"
   },
   "바라카몬-anime-series": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "바라카몬 (애니메이션)"
   },
   "바람과-함께-사라지다-1939년-영화": {
    "grade": 12,
@@ -2379,7 +2663,8 @@
    "src": "kmrb",
    "no": "2017-MF00220",
    "date": "2017-01-31",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2004163&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2004163&mi=1090",
+   "name": "바람과 함께 사라지다 (1939년 영화)"
   },
   "바이올렛-에버가든": {
    "grade": 15,
@@ -2395,7 +2680,8 @@
    "src": "kmrb",
    "no": "2018-MF00976",
    "date": "2018-05-28",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2091771&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2091771&mi=1090",
+   "name": "바이올렛 에버가든"
   },
   "바이올렛-에버가든-극장판": {
    "grade": 0,
@@ -2411,7 +2697,8 @@
    "src": "kmrb",
    "no": "2020-MF02405",
    "date": "2020-10-14",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2227392&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2227392&mi=1090",
+   "name": "바이올렛 에버가든 극장판"
   },
   "반딧불의-묘": {
    "grade": 12,
@@ -2420,7 +2707,8 @@
    "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20060165",
    "alias": [
     "반딧불이의 묘"
-   ]
+   ],
+   "name": "반딧불의 묘"
   },
   "반지의-제왕-반지-원정대": {
    "title": "반지의 제왕: 반지 원정대",
@@ -2442,7 +2730,8 @@
   },
   "백-투-더-퓨처": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "백 투 더 퓨처"
   },
   "버닝": {
    "grade": 19,
@@ -2458,7 +2747,8 @@
    "src": "kmrb",
    "no": "2018-MF00762",
    "date": "2018-04-23",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2087357&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2087357&mi=1090",
+   "name": "버닝"
   },
   "벌새": {
    "grade": 15,
@@ -2474,7 +2764,8 @@
    "src": "kmrb",
    "no": "2019-MF01528",
    "date": "2019-07-29",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2164002&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2164002&mi=1090",
+   "name": "벌새"
   },
   "범죄도시": {
    "title": "범죄도시",
@@ -2508,7 +2799,8 @@
    "src": "kmrb",
    "no": "2022-MF00317",
    "date": "2022-02-09",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2301660&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2301660&mi=1090",
+   "name": "범죄도시2"
   },
   "범죄도시3": {
    "title": "범죄도시3",
@@ -2560,7 +2852,8 @@
    "src": "kmrb",
    "no": "2014-MF01401",
    "date": "2014-12-18",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1067914&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1067914&mi=1090",
+   "name": "베테랑"
   },
   "벤허": {
    "grade": 0,
@@ -2576,14 +2869,16 @@
    "src": "kmrb",
    "no": "2016-MF00868",
    "date": "2016-06-15",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1155696&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1155696&mi=1090",
+   "name": "벤허"
   },
   "벼랑-위의-포뇨": {
    "grade": 0,
    "src": "kmrb",
    "no": "2008-F427",
    "date": "2008-11-11",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=6704&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=6704&mi=1090",
+   "name": "벼랑 위의 포뇨"
   },
   "변호인": {
    "grade": 15,
@@ -2599,13 +2894,15 @@
    "src": "kmrb",
    "no": "2013-MF00820",
    "date": "2013-11-18",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1024004&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1024004&mi=1090",
+   "name": "변호인"
   },
   "봄날은-간다": {
    "grade": 15,
    "src": "kobis",
    "date": "2001-09-28",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20010013"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20010013",
+   "name": "봄날은 간다"
   },
   "봇치-더-록": {
    "grade": 12,
@@ -2622,7 +2919,8 @@
    "no": "2024-MF01676",
    "date": "2024-06-26",
    "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2452113&mi=1090",
-   "note": "극장 총집편 전편 기준"
+   "note": "극장 총집편 전편 기준",
+   "name": "봇치 더 록!"
   },
   "부산행": {
    "grade": 15,
@@ -2638,7 +2936,8 @@
    "src": "kmrb",
    "no": "2016-MF00717",
    "date": "2016-05-16",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1145244&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1145244&mi=1090",
+   "name": "부산행"
   },
   "뷰티-인사이드": {
    "title": "뷰티 인사이드",
@@ -2660,7 +2959,8 @@
   },
   "블랙-클로버-2기": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "블랙 클로버 2기"
   },
   "블레이드-러너": {
    "grade": 15,
@@ -2676,7 +2976,8 @@
    "src": "kmrb",
    "no": "2018-MF00204",
    "date": "2018-01-31",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2071716&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2071716&mi=1090",
+   "name": "블레이드 러너"
   },
   "블레이드-러너-2049": {
    "grade": 15,
@@ -2692,7 +2993,8 @@
    "src": "kmrb",
    "no": "2017-MF01624",
    "date": "2017-09-13",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2045220&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2045220&mi=1090",
+   "name": "블레이드 러너 2049"
   },
   "비긴-어게인": {
    "title": "비긴 어게인",
@@ -2714,11 +3016,31 @@
   },
   "비와-너와-애니메이션-시리즈": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "비와 너와 (애니메이션 시리즈)"
   },
   "비포-3부작": {
    "grade": null,
-   "note": "세 편을 묶은 이름이라 한 등급으로 말할 수 없어요"
+   "note": "세 편을 묶은 이름이라 한 등급으로 말할 수 없어요",
+   "name": "비포 3부작"
+  },
+  "비포-미드나잇": {
+   "title": "비포 미드나잇",
+   "name": "비포 미드나잇",
+   "grade": 19,
+   "axes": [
+    19,
+    19,
+    12,
+    19,
+    0,
+    12,
+    15
+   ],
+   "src": "kmrb",
+   "no": "2013-MF00203",
+   "date": "2013-05-10",
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1007170&mi=1090"
   },
   "비포-선라이즈": {
    "grade": 15,
@@ -2734,7 +3056,26 @@
    "src": "kmrb",
    "no": "2016-MF00388",
    "date": "2016-03-17",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1138749&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1138749&mi=1090",
+   "name": "비포 선라이즈"
+  },
+  "비포-선셋": {
+   "title": "비포 선셋",
+   "name": "비포 선셋",
+   "grade": 15,
+   "axes": [
+    15,
+    12,
+    0,
+    15,
+    0,
+    12,
+    0
+   ],
+   "src": "kmrb",
+   "no": "2016-MF01270",
+   "date": "2016-08-22",
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1171000&mi=1090"
   },
   "빅-히어로": {
    "title": "빅 히어로",
@@ -2768,7 +3109,8 @@
    "src": "kmrb",
    "no": "2025-MF00527",
    "date": "2025-03-07",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2494291&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2494291&mi=1090",
+   "name": "사유리"
   },
   "사이버펑크-에지-러너-2": {
    "grade": 19,
@@ -2785,7 +3127,8 @@
    "no": "2026-NFLX-06108",
    "date": "20261013",
    "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=ORS&rcvNo=30093&mi=1094",
-   "note": "자체등급분류 1건 중 1건의 등급 기준"
+   "note": "자체등급분류 1건 중 1건의 등급 기준",
+   "name": "사이버펑크: 에지 러너 2"
   },
   "사이버펑크-엣지러너": {
    "grade": 19,
@@ -2804,17 +3147,20 @@
    "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2344901&mi=1090",
    "alias": [
     "사이버펑크 엣지러너"
-   ]
+   ],
+   "name": "사이버펑크: 엣지러너"
   },
   "살다": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "살다"
   },
   "살인의-추억": {
    "grade": 15,
    "src": "kobis",
    "date": "2003-04-25",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20030046"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20030046",
+   "name": "살인의 추억"
   },
   "서브스턴스": {
    "title": "서브스턴스",
@@ -2848,13 +3194,15 @@
    "src": "kmrb",
    "no": "2023-MF02836",
    "date": "2023-10-18",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2409312&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2409312&mi=1090",
+   "name": "서울의 봄"
   },
   "세상의-중심에서-사랑을-외치다": {
    "grade": 12,
    "src": "kobis",
    "date": "2004-10-08",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20040656"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20040656",
+   "name": "세상의 중심에서 사랑을 외치다"
   },
   "센과-치히로의-행방불명": {
    "grade": 0,
@@ -2870,7 +3218,8 @@
    "src": "kmrb",
    "no": "2015-MF00065",
    "date": "2015-01-16",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1074086&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1074086&mi=1090",
+   "name": "센과 치히로의 행방불명"
   },
   "셰르부르의-우산": {
    "grade": 12,
@@ -2886,7 +3235,8 @@
    "src": "kmrb",
    "no": "2019-MF00455",
    "date": "2019-03-13",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2141533&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2141533&mi=1090",
+   "name": "셰르부르의 우산"
   },
   "소공녀": {
    "grade": 15,
@@ -2902,7 +3252,8 @@
    "src": "kmrb",
    "no": "2018-MF00298",
    "date": "2018-02-14",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2074873&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2074873&mi=1090",
+   "name": "소공녀"
   },
   "소울": {
    "grade": 0,
@@ -2918,7 +3269,8 @@
    "src": "kmrb",
    "no": "2020-MF02826",
    "date": "2020-12-02",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2232361&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2232361&mi=1090",
+   "name": "소울"
   },
   "소중한-날의-꿈": {
    "grade": 0,
@@ -2934,7 +3286,8 @@
    "src": "kmrb",
    "no": "2011-F289",
    "date": "2011-06-02",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=26120&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=26120&mi=1090",
+   "name": "소중한 날의 꿈"
   },
   "쇼생크-탈출": {
    "title": "쇼생크 탈출",
@@ -3004,7 +3357,8 @@
    "src": "kmrb",
    "no": "2023-MF00013",
    "date": "2023-01-02",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2359809&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2359809&mi=1090",
+   "name": "스즈메의 문단속"
   },
   "스타워즈-새로운-희망": {
    "grade": 0,
@@ -3013,7 +3367,8 @@
    "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=19780080",
    "alias": [
     "스타워즈"
-   ]
+   ],
+   "name": "스타워즈: 새로운 희망"
   },
   "스타의-보디가드": {
    "grade": 15,
@@ -3032,7 +3387,8 @@
    "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2111271&mi=1090",
    "alias": [
     "보디가드"
-   ]
+   ],
+   "name": "스타의 보디가드"
   },
   "스파이-가족": {
    "grade": 15,
@@ -3053,7 +3409,8 @@
    "alias": [
     "스파이 패밀리",
     "스파이패밀리"
-   ]
+   ],
+   "name": "스파이×가족"
   },
   "스파이더맨-뉴-유니버스": {
    "grade": 12,
@@ -3069,7 +3426,26 @@
    "src": "kmrb",
    "no": "2018-MF02316",
    "date": "2018-12-03",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2121411&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2121411&mi=1090",
+   "name": "스파이더맨: 뉴 유니버스"
+  },
+  "스파이더맨-브랜드-뉴-데이": {
+   "title": "스파이더맨: 브랜드 뉴 데이",
+   "name": "스파이더맨: 브랜드 뉴 데이",
+   "grade": 12,
+   "axes": [
+    12,
+    0,
+    12,
+    12,
+    12,
+    0,
+    0
+   ],
+   "src": "kmrb",
+   "no": "2026-MF02052",
+   "date": "2026-07-15",
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2581019&mi=1090"
   },
   "슬픈-열대-박해수-주연-영화": {
    "grade": 19,
@@ -3085,7 +3461,8 @@
    "src": "kmrb",
    "no": "2026-MF03091",
    "date": "2026-11-02",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2601426&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2601426&mi=1090",
+   "name": "슬픈 열대 (박해수 주연 영화)"
   },
   "시": {
    "grade": 15,
@@ -3101,7 +3478,8 @@
    "src": "kmrb",
    "no": "2010-F156",
    "date": "2010-04-20",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=16170&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=16170&mi=1090",
+   "name": "시"
   },
   "시간을-달리는-소녀": {
    "grade": 0,
@@ -3117,7 +3495,8 @@
    "src": "kmrb",
    "no": "2014-MF01107",
    "date": "2014-10-14",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1045166&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1045166&mi=1090",
+   "name": "시간을 달리는 소녀"
   },
   "시네마-천국": {
    "grade": 0,
@@ -3133,11 +3512,31 @@
    "src": "kmrb",
    "no": "2013-MF00606",
    "date": "2013-09-13",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1020410&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1020410&mi=1090",
+   "name": "시네마 천국"
   },
   "시민-케인": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "시민 케인"
+  },
+  "시애틀의-잠-못-이루는-밤": {
+   "title": "시애틀의 잠 못 이루는 밤",
+   "name": "시애틀의 잠 못 이루는 밤",
+   "grade": 12,
+   "axes": [
+    12,
+    12,
+    0,
+    12,
+    0,
+    12,
+    0
+   ],
+   "src": "kmrb",
+   "no": "2016-MF02129",
+   "date": "2016-12-22",
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1193245&mi=1090"
   },
   "시월애": {
    "title": "시월애",
@@ -3151,13 +3550,15 @@
    "grade": 19,
    "src": "kobis",
    "date": "2005-11-04",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20040784"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20040784",
+   "name": "시티 오브 갓"
   },
   "식스-센스": {
    "grade": 12,
    "src": "kobis",
    "date": "1999-09-18",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=19990265"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=19990265",
+   "name": "식스 센스"
   },
   "신과함께-인과-연": {
    "grade": 12,
@@ -3173,7 +3574,8 @@
    "src": "kmrb",
    "no": "2018-MF01211",
    "date": "2018-07-09",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2096550&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2096550&mi=1090",
+   "name": "신과함께-인과 연"
   },
   "신과함께-죄와-벌": {
    "grade": 12,
@@ -3189,7 +3591,8 @@
    "src": "kmrb",
    "no": "2017-MF02022",
    "date": "2017-11-22",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2051711&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2051711&mi=1090",
+   "name": "신과함께: 죄와 벌"
   },
   "신세계-2013년-영화": {
    "grade": 19,
@@ -3205,13 +3608,15 @@
    "src": "kmrb",
    "no": "2013-F65",
    "date": "2013-01-29",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=55722&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=55722&mi=1090",
+   "name": "신세계 (2013년 영화)"
   },
   "실미도-영화": {
    "grade": 15,
    "src": "kobis",
    "date": "2003-12-24",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20030410"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20030410",
+   "name": "실미도 (영화)"
   },
   "써니": {
    "title": "써니",
@@ -3263,7 +3668,8 @@
    "src": "kmrb",
    "no": "2016-MF00708",
    "date": "2016-05-16",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1150134&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1150134&mi=1090",
+   "name": "아가씨"
   },
   "아기상어-크리스마스-스페셜-산타-선발-대회": {
    "grade": 0,
@@ -3279,7 +3685,26 @@
    "src": "kmrb",
    "no": "2026-MF03157",
    "date": "2026-11-04",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2603820&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2603820&mi=1090",
+   "name": "아기상어 크리스마스 스페셜: 산타 선발 대회"
+  },
+  "아름다운-초저녁달": {
+   "title": "아름다운 초저녁달",
+   "name": "아름다운 초저녁달",
+   "grade": 12,
+   "axes": [
+    0,
+    12,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "src": "kmrb",
+   "no": "2026-MF02867",
+   "date": "2026-10-07",
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2597539&mi=1090"
   },
   "아멜리에": {
    "grade": 15,
@@ -3295,7 +3720,8 @@
    "src": "kmrb",
    "no": "2021-MF02270",
    "date": "2021-09-13",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2277563&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2277563&mi=1090",
+   "name": "아멜리에"
   },
   "아무도-모른다": {
    "grade": 0,
@@ -3311,7 +3737,8 @@
    "src": "kmrb",
    "no": "2016-MF01982",
    "date": "2016-12-05",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1187228&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1187228&mi=1090",
+   "name": "아무도 모른다"
   },
   "아바타": {
    "grade": 12,
@@ -3327,11 +3754,13 @@
    "src": "kmrb",
    "no": "2009-F430",
    "date": "2009-11-30",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=12422&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=12422&mi=1090",
+   "name": "아바타"
   },
   "아바타-라스트-에어벤더": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "아바타: 라스트 에어벤더"
   },
   "아바타-물의-길": {
    "title": "아바타: 물의 길",
@@ -3401,7 +3830,8 @@
    "src": "kmrb",
    "no": "2020-MF02391",
    "date": "2020-10-14",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2227224&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2227224&mi=1090",
+   "name": "아키라"
   },
   "악마를-보았다": {
    "grade": 19,
@@ -3417,14 +3847,16 @@
    "src": "kmrb",
    "no": "2010-F326",
    "date": "2010-08-10",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=19622&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=19622&mi=1090",
+   "name": "악마를 보았다"
   },
   "안경-2007년-일본-영화": {
    "grade": 0,
    "src": "kmrb",
    "no": "2007-F488",
    "date": "2007-11-21",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1398&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1398&mi=1090",
+   "name": "안경 (2007년 일본 영화)"
   },
   "알라딘": {
    "title": "알라딘",
@@ -3448,7 +3880,8 @@
    "grade": 15,
    "src": "kobis",
    "date": "2004-08-20",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20040613"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20040613",
+   "name": "알포인트"
   },
   "암살": {
    "grade": 15,
@@ -3464,7 +3897,8 @@
    "src": "kmrb",
    "no": "2015-MF00751",
    "date": "2015-07-06",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1093246&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1093246&mi=1090",
+   "name": "암살"
   },
   "암호레스-페루스": {
    "grade": 19,
@@ -3473,7 +3907,8 @@
    "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20010278",
    "alias": [
     "아모레스 페로스"
-   ]
+   ],
+   "name": "암호레스 페루스"
   },
   "앙-an-2015년-일본-영화": {
    "grade": 12,
@@ -3492,7 +3927,26 @@
    "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1103931&mi=1090",
    "alias": [
     "앙: 단팥 인생 이야기"
-   ]
+   ],
+   "name": "앙 (An, 2015년 일본 영화)"
+  },
+  "양지의-그녀": {
+   "title": "양지의 그녀",
+   "name": "양지의 그녀",
+   "grade": 12,
+   "axes": [
+    12,
+    12,
+    0,
+    0,
+    12,
+    12,
+    12
+   ],
+   "src": "kmrb",
+   "no": "2019-MF00079",
+   "date": "2019-01-14",
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2133090&mi=1090"
   },
   "어느-가족": {
    "grade": 15,
@@ -3508,7 +3962,8 @@
    "src": "kmrb",
    "no": "2018-MF01154",
    "date": "2018-06-27",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2095987&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2095987&mi=1090",
+   "name": "어느 가족"
   },
   "어바웃-타임": {
    "grade": 15,
@@ -3524,7 +3979,8 @@
    "src": "kmrb",
    "no": "2013-MF00350",
    "date": "2013-06-26",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1011121&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1011121&mi=1090",
+   "name": "어바웃 타임"
   },
   "어벤져스": {
    "title": "어벤져스",
@@ -3558,7 +4014,8 @@
    "src": "kmrb",
    "no": "2026-MF03400",
    "date": "2026-12-02",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2606233&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2606233&mi=1090",
+   "name": "어벤져스: 둠스데이"
   },
   "언어의-정원": {
    "title": "언어의 정원",
@@ -3592,11 +4049,13 @@
    "src": "kmrb",
    "no": "2009-F167",
    "date": "2009-05-20",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=9300&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=9300&mi=1090",
+   "name": "업 (Up, 2009)"
   },
   "에릭을-찾아서": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "에릭을 찾아서"
   },
   "에이리언": {
    "grade": 15,
@@ -3612,7 +4071,8 @@
    "src": "kmrb",
    "no": "2017-MF00665",
    "date": "2017-04-12",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2018444&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2018444&mi=1090",
+   "name": "에이리언"
   },
   "엑시트": {
    "title": "엑시트",
@@ -3688,7 +4148,8 @@
   },
   "여유로운-캠프": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "여유로운 캠프"
   },
   "연애-빠진-로맨스": {
    "title": "연애 빠진 로맨스",
@@ -3740,7 +4201,8 @@
    "src": "kmrb",
    "no": "2025-MF01685",
    "date": "2025-07-07",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2515531&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2515531&mi=1090",
+   "name": "연의 편지 (2025년 애니메이션 영화)"
   },
   "엽기적인-그녀": {
    "title": "엽기적인 그녀",
@@ -3765,7 +4227,8 @@
    "src": "kmrb",
    "no": "2008-F308",
    "date": "2008-07-30",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=5366&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=5366&mi=1090",
+   "name": "영웅본색"
   },
   "오늘-밤-세계에서-이-사랑이-사라진다-해도-2022년-영화": {
    "grade": 12,
@@ -3781,7 +4244,26 @@
    "src": "kmrb",
    "no": "2022-MF02625",
    "date": "2022-10-25",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2346123&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2346123&mi=1090",
+   "name": "오늘 밤, 세계에서 이 사랑이 사라진다 해도 (2022년 영화)"
+  },
+  "오케이-마담-2": {
+   "title": "오케이 마담 2",
+   "name": "오케이 마담 2",
+   "grade": 15,
+   "axes": [
+    12,
+    0,
+    15,
+    15,
+    12,
+    12,
+    12
+   ],
+   "src": "kmrb",
+   "no": "2026-MF02086",
+   "date": "2026-07-20",
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2583141&mi=1090"
   },
   "오펜하이머": {
    "title": "오펜하이머",
@@ -3816,13 +4298,15 @@
    "no": "2024-NFLX-01129",
    "date": "20240702",
    "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=ORS&rcvNo=7366&mi=1094",
-   "note": "자체등급분류 4건 중 4건의 등급 기준"
+   "note": "자체등급분류 4건 중 4건의 등급 기준",
+   "name": "옥토넛"
   },
   "올드보이": {
    "grade": 19,
    "src": "kobis",
    "date": "2003-11-21",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20030350"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20030350",
+   "name": "올드보이"
   },
   "와일드-로봇": {
    "title": "와일드 로봇",
@@ -3856,7 +4340,8 @@
    "src": "kmrb",
    "no": "2026-MF02797",
    "date": "2026-09-23",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2596041&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2596041&mi=1090",
+   "name": "와호장룡 (Crouching Tiger, Hidden Dragon, 2000)"
   },
   "완득이": {
    "title": "완득이",
@@ -3908,13 +4393,33 @@
    "src": "kmrb",
    "no": "2026-MF00002",
    "date": "2026-01-05",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2544816&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2544816&mi=1090",
+   "name": "왕과 사는 남자"
   },
   "왕의-남자": {
    "grade": 15,
    "src": "kobis",
    "date": "2005-12-29",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20050333"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20050333",
+   "name": "왕의 남자"
+  },
+  "요노스케-이야기": {
+   "title": "요노스케 이야기",
+   "name": "요노스케 이야기",
+   "grade": 12,
+   "axes": [
+    12,
+    12,
+    0,
+    12,
+    0,
+    12,
+    12
+   ],
+   "src": "kmrb",
+   "no": "2016-MF00490",
+   "date": "2016-04-04",
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1135049&mi=1090"
   },
   "우리들": {
    "grade": 0,
@@ -3930,14 +4435,16 @@
    "src": "kmrb",
    "no": "2016-MF00636",
    "date": "2016-04-26",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1146527&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1146527&mi=1090",
+   "name": "우리들"
   },
   "워낭소리": {
    "grade": 0,
    "src": "kmrb",
    "no": "2008-F492",
    "date": "2008-12-29",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=7361&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=7361&mi=1090",
+   "name": "워낭소리"
   },
   "원더": {
    "title": "원더",
@@ -3962,7 +4469,8 @@
    "src": "kmrb",
    "no": "2008-F270",
    "date": "2008-06-30",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=4868&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=4868&mi=1090",
+   "name": "월-E"
   },
   "웡카": {
    "title": "웡카",
@@ -4032,7 +4540,8 @@
    "src": "kmrb",
    "no": "2016-MF00798",
    "date": "2016-05-30",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1151101&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1151101&mi=1090",
+   "name": "유주얼 서스펙트"
   },
   "유즈키네-사형제": {
    "grade": 12,
@@ -4049,7 +4558,8 @@
    "no": "2025-LGUT-00248",
    "date": "20250520",
    "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=ORS&rcvNo=13916&mi=1094",
-   "note": "자체등급분류 1건 중 1건의 등급 기준"
+   "note": "자체등급분류 1건 중 1건의 등급 기준",
+   "name": "유즈키네 사형제"
   },
   "육사오": {
    "title": "육사오",
@@ -4071,7 +4581,8 @@
   },
   "이-별에-우린": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "이 별에 우린"
   },
   "이-투-마마-탐비엔": {
    "grade": 19,
@@ -4080,13 +4591,15 @@
    "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20020097",
    "alias": [
     "이 투 마마"
-   ]
+   ],
+   "name": "이 투 마마 탐비엔"
   },
   "이웃집-토토로": {
    "grade": 0,
    "src": "kobis",
    "date": "2001-07-28",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=19880001"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=19880001",
+   "name": "이웃집 토토로"
   },
   "이터널-선샤인": {
    "title": "이터널 선샤인",
@@ -4110,7 +4623,8 @@
    "src": "kmrb",
    "no": "2017-MF00383",
    "date": "2017-02-23",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2009613&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2009613&mi=1090",
+   "name": "인비저블 게스트"
   },
   "인사이드-아웃": {
    "grade": 0,
@@ -4126,7 +4640,8 @@
    "src": "kmrb",
    "no": "2015-MF00664",
    "date": "2015-06-16",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1092299&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1092299&mi=1090",
+   "name": "인사이드 아웃"
   },
   "인사이드-아웃-2": {
    "grade": 0,
@@ -4142,7 +4657,8 @@
    "src": "kmrb",
    "no": "2024-MF01445",
    "date": "2024-06-03",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2447427&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2447427&mi=1090",
+   "name": "인사이드 아웃 2"
   },
   "인생은-아름다워": {
    "grade": 0,
@@ -4158,7 +4674,8 @@
    "src": "kmrb",
    "no": "2016-MF00180",
    "date": "2016-02-04",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1133169&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1133169&mi=1090",
+   "name": "인생은 아름다워"
   },
   "인터스텔라": {
    "grade": 12,
@@ -4174,7 +4691,8 @@
    "src": "kmrb",
    "no": "2014-MF01102",
    "date": "2014-10-11",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1063916&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1063916&mi=1090",
+   "name": "인터스텔라"
   },
   "인투치블": {
    "grade": 12,
@@ -4194,7 +4712,8 @@
    "alias": [
     "언터처블: 1%의 우정",
     "언터처블"
-   ]
+   ],
+   "name": "인투치블"
   },
   "입에-대한-앙케트-공포-영화": {
    "grade": 15,
@@ -4210,11 +4729,13 @@
    "src": "kmrb",
    "no": "2026-MF02606",
    "date": "2026-09-07",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2583762&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2583762&mi=1090",
+   "name": "입에 대한 앙케트 (공포 영화)"
   },
   "잊혀진-사람들-los-olvidados": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "잊혀진 사람들 (Los Olvidados)"
   },
   "자전거-도둑": {
    "grade": 12,
@@ -4230,11 +4751,13 @@
    "src": "kmrb",
    "no": "2023-MF00544",
    "date": "2023-02-20",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2366722&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2366722&mi=1090",
+   "name": "자전거 도둑"
   },
   "잔느-딜망": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "잔느 딜망"
   },
   "장송의-프리렌": {
    "grade": 15,
@@ -4251,13 +4774,15 @@
    "no": "2026-NFLX-01638",
    "date": "20260321",
    "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=ORS&rcvNo=22214&mi=1094",
-   "note": "자체등급분류 35건 중 29건의 등급 기준"
+   "note": "자체등급분류 35건 중 29건의 등급 기준",
+   "name": "장송의 프리렌"
   },
   "장화-홍련": {
    "grade": 12,
    "src": "kobis",
    "date": "2003-06-13",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20030131"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20030131",
+   "name": "장화, 홍련"
   },
   "조제-호랑이-그리고-물고기들": {
    "grade": 15,
@@ -4273,7 +4798,8 @@
    "src": "kmrb",
    "no": "2016-MF00230",
    "date": "2016-02-18",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1134459&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1134459&mi=1090",
+   "name": "조제, 호랑이 그리고 물고기들"
   },
   "조커": {
    "title": "조커",
@@ -4307,7 +4833,8 @@
    "src": "kmrb",
    "no": "2025-MF01910",
    "date": "2025-07-23",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2521283&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2521283&mi=1090",
+   "name": "죠스"
   },
   "주술회전": {
    "grade": 19,
@@ -4324,17 +4851,20 @@
    "no": "2026-NFLX-01626",
    "date": "20260320",
    "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=ORS&rcvNo=22206&mi=1094",
-   "note": "자체등급분류 11건 중 11건의 등급 기준"
+   "note": "자체등급분류 11건 중 11건의 등급 기준",
+   "name": "주술회전"
   },
   "주온": {
    "grade": 12,
    "src": "kobis",
    "date": "2003-06-27",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20030085"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20030085",
+   "name": "주온"
   },
   "주온-시리즈": {
    "grade": null,
-   "note": "여러 편을 묶은 이름이라 한 등급으로 말할 수 없어요"
+   "note": "여러 편을 묶은 이름이라 한 등급으로 말할 수 없어요",
+   "name": "주온 시리즈"
   },
   "주토피아": {
    "grade": 0,
@@ -4350,7 +4880,8 @@
    "src": "kmrb",
    "no": "2016-MF00153",
    "date": "2016-02-01",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1132358&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1132358&mi=1090",
+   "name": "주토피아"
   },
   "주토피아-2": {
    "grade": 0,
@@ -4366,7 +4897,8 @@
    "src": "kmrb",
    "no": "2025-MF03006",
    "date": "2025-11-12",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2538237&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2538237&mi=1090",
+   "name": "주토피아 2"
   },
   "줄-앤-짐": {
    "grade": 15,
@@ -4382,14 +4914,16 @@
    "src": "kmrb",
    "no": "2023-MF00223",
    "date": "2023-01-17",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2362392&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2362392&mi=1090",
+   "name": "줄 앤 짐"
   },
   "중경삼림": {
    "grade": 15,
    "src": "kmrb",
    "no": "2007-F494",
    "date": "2007-11-26",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1506&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1506&mi=1090",
+   "name": "중경삼림"
   },
   "쥘과-짐": {
    "grade": 15,
@@ -4405,7 +4939,8 @@
    "src": "kmrb",
    "no": "2023-MF00223",
    "date": "2023-01-17",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2362392&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2362392&mi=1090",
+   "name": "쥘과 짐"
   },
   "쥬라기-공원": {
    "grade": 12,
@@ -4421,7 +4956,8 @@
    "src": "kmrb",
    "no": "2013-MF00212",
    "date": "2013-05-15",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1002663&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1002663&mi=1090",
+   "name": "쥬라기 공원"
   },
   "쥬만지-넥스트-레벨": {
    "title": "쥬만지: 넥스트 레벨",
@@ -4445,7 +4981,8 @@
    "grade": 19,
    "src": "kobis",
    "date": "1997-11-08",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=19970293"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=19970293",
+   "name": "증오"
   },
   "지금-만나러-갑니다-2004년작": {
    "grade": 12,
@@ -4461,7 +4998,8 @@
    "src": "kmrb",
    "no": "2016-MF01520",
    "date": "2016-10-06",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1175518&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1175518&mi=1090",
+   "name": "지금, 만나러 갑니다 (2004년작)"
   },
   "지금-만나러-갑니다-2018년-한국-영화": {
    "title": "지금 만나러 갑니다 (2018년 한국 영화)",
@@ -4481,6 +5019,24 @@
    "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2073275&mi=1090",
    "name": "지금 만나러 갑니다 (2018년 한국 영화)"
   },
+  "진짜로-일어날지도-몰라-기적": {
+   "title": "진짜로 일어날지도 몰라 기적",
+   "name": "진짜로 일어날지도 몰라 기적",
+   "grade": 0,
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "src": "kmrb",
+   "no": "2011-F729",
+   "date": "2011-12-16",
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=34244&mi=1090"
+  },
   "집으로": {
    "title": "집으로...",
    "grade": 0,
@@ -4493,11 +5049,13 @@
    "grade": 15,
    "src": "kobis",
    "date": "2004-07-09",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20040605"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20040605",
+   "name": "착신아리"
   },
   "천국의-아이들-les-enfants-du-paradis-1945-film": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "천국의 아이들"
   },
   "천년여우": {
    "grade": 0,
@@ -4513,20 +5071,59 @@
    "src": "kmrb",
    "no": "2026-MF03078",
    "date": "2026-10-28",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2602102&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2602102&mi=1090",
+   "name": "천년여우"
   },
   "천년여우-여우비": {
    "grade": 0,
    "src": "kobis",
    "date": "2007-01-25",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20060408"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20060408",
+   "name": "천년여우 여우비"
+  },
+  "첫-키스만-50번째": {
+   "title": "첫 키스만 50번째",
+   "name": "첫 키스만 50번째",
+   "grade": 15,
+   "axes": [
+    15,
+    15,
+    12,
+    15,
+    12,
+    12,
+    12
+   ],
+   "src": "kmrb",
+   "no": "2017-MF00836",
+   "date": "2017-05-11",
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2023768&mi=1090"
+  },
+  "청춘-18x2-너에게로-이어지는-길": {
+   "title": "청춘 18X2 너에게로 이어지는 길",
+   "name": "청춘 18X2 너에게로 이어지는 길",
+   "grade": 12,
+   "axes": [
+    0,
+    0,
+    0,
+    12,
+    0,
+    12,
+    12
+   ],
+   "src": "kmrb",
+   "no": "2024-MF00844",
+   "date": "2024-04-01",
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2437292&mi=1090"
   },
   "추격자": {
    "grade": 19,
    "src": "kmrb",
    "no": "2008-F47",
    "date": "2008-01-25",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2505&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2505&mi=1090",
+   "name": "추격자"
   },
   "추락의-해부": {
    "grade": 15,
@@ -4542,7 +5139,8 @@
    "src": "kmrb",
    "no": "2024-MF00029",
    "date": "2024-01-03",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2423412&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2423412&mi=1090",
+   "name": "추락의 해부"
   },
   "추억의-마니": {
    "title": "추억의 마니",
@@ -4576,14 +5174,16 @@
    "src": "kmrb",
    "no": "2018-MF01360",
    "date": "2018-07-30",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2101123&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2101123&mi=1090",
+   "name": "카메라를 멈추면 안 돼!"
   },
   "카모메-식당": {
    "grade": 0,
    "src": "kmrb",
    "no": "2007-F462",
    "date": "2007-11-05",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=593&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=593&mi=1090",
+   "name": "카모메 식당"
   },
   "컨저링": {
    "title": "컨저링",
@@ -4617,7 +5217,8 @@
    "src": "kmrb",
    "no": "2017-MF02003",
    "date": "2017-11-20",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2056348&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2056348&mi=1090",
+   "name": "코코"
   },
   "코타로는-1인-가구": {
    "grade": 12,
@@ -4633,7 +5234,8 @@
    "src": "kmrb",
    "no": "2022-MF00365",
    "date": "2022-02-15",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2304973&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2304973&mi=1090",
+   "name": "코타로는 1인 가구"
   },
   "쿵푸팬더": {
    "title": "쿵푸팬더",
@@ -4644,11 +5246,30 @@
    "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=4080&mi=1090",
    "name": "쿵푸팬더"
   },
+  "쿵푸팬더-4": {
+   "title": "쿵푸팬더 4",
+   "name": "쿵푸팬더 4",
+   "grade": 0,
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "src": "kmrb",
+   "no": "2024-MF00621",
+   "date": "2024-03-06",
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2432366&mi=1090"
+  },
   "큐어": {
    "grade": 15,
    "src": "kobis",
    "date": "2022-07-06",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=19978805"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=19978805",
+   "name": "큐어"
   },
   "크레이지-리치-아시안": {
    "grade": 12,
@@ -4664,29 +5285,34 @@
    "src": "kmrb",
    "no": "2018-MF01948",
    "date": "2018-10-15",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2115631&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2115631&mi=1090",
+   "name": "크레이지 리치 아시안"
   },
   "크레이지-스투피드-러브": {
    "grade": 15,
    "src": "kobis",
    "date": "해당정보없음",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20135063"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20135063",
+   "name": "크레이지, 스투피드, 러브"
   },
   "클라우스": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "클라우스"
   },
   "클래식-2003년-한국-영화": {
    "grade": 12,
    "src": "kobis",
    "date": "2003-01-30",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20030003"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20030003",
+   "name": "클래식 (2003년 한국 영화)"
   },
   "키리쿠와-마녀": {
    "grade": 0,
    "src": "kobis",
    "date": "2000-12-30",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20000324"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20000324",
+   "name": "키리쿠와 마녀"
   },
   "킹-오브-킹스-애니메이션": {
    "grade": 0,
@@ -4702,7 +5328,8 @@
    "src": "kmrb",
    "no": "2025-MF01513",
    "date": "2025-06-18",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2514639&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2514639&mi=1090",
+   "name": "킹 오브 킹스 (애니메이션)"
   },
   "타이타닉": {
    "grade": 15,
@@ -4718,7 +5345,8 @@
    "src": "kmrb",
    "no": "2023-MF00308",
    "date": "2023-01-30",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2361616&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2361616&mi=1090",
+   "name": "타이타닉"
   },
   "타인의-삶": {
    "grade": 15,
@@ -4734,7 +5362,26 @@
    "src": "kmrb",
    "no": "2013-F22",
    "date": "2013-01-14",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=55519&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=55519&mi=1090",
+   "name": "타인의 삶"
+  },
+  "타짜-벨제붑의-노래": {
+   "title": "타짜: 벨제붑의 노래",
+   "name": "타짜: 벨제붑의 노래",
+   "grade": 19,
+   "axes": [
+    19,
+    15,
+    19,
+    15,
+    15,
+    15,
+    15
+   ],
+   "src": "kmrb",
+   "no": "2026-MF02582",
+   "date": "2026-09-02",
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2589448&mi=1090"
   },
   "탑건": {
    "title": "탑건",
@@ -4754,11 +5401,48 @@
    "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2072811&mi=1090",
    "name": "탑건"
   },
+  "탑건-매버릭": {
+   "title": "탑건: 매버릭",
+   "name": "탑건: 매버릭",
+   "grade": 12,
+   "axes": [
+    12,
+    0,
+    12,
+    0,
+    12,
+    0,
+    0
+   ],
+   "src": "kmrb",
+   "no": "2022-MF01001",
+   "date": "2022-05-02",
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2313925&mi=1090"
+  },
   "태극기-휘날리며": {
    "grade": 15,
    "src": "kobis",
    "date": "2004-02-05",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20030371"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20030371",
+   "name": "태극기 휘날리며"
+  },
+  "태풍이-지나가고": {
+   "title": "태풍이 지나가고",
+   "name": "태풍이 지나가고",
+   "grade": 12,
+   "axes": [
+    12,
+    0,
+    0,
+    12,
+    0,
+    12,
+    12
+   ],
+   "src": "kmrb",
+   "no": "2016-MF00923",
+   "date": "2016-06-27",
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1156134&mi=1090"
   },
   "택시운전사": {
    "grade": 15,
@@ -4774,7 +5458,8 @@
    "src": "kmrb",
    "no": "2017-MF01114",
    "date": "2017-06-28",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2028229&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2028229&mi=1090",
+   "name": "택시운전사"
   },
   "터미네이터-2-심판의-날": {
    "grade": 15,
@@ -4790,7 +5475,8 @@
    "src": "kmrb",
    "no": "2015-MF00750",
    "date": "2015-07-03",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1098256&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1098256&mi=1090",
+   "name": "터미네이터 2: 심판의 날"
   },
   "템빨-아이템의-힘": {
    "grade": 15,
@@ -4807,7 +5493,8 @@
    "no": "2026-NFLX-07683",
    "date": "20261207",
    "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=ORS&rcvNo=32674&mi=1094",
-   "note": "자체등급분류 12건 중 12건의 등급 기준"
+   "note": "자체등급분류 12건 중 12건의 등급 기준",
+   "name": "템빨 ~아이템의 힘~"
   },
   "토이-스토리": {
    "grade": 0,
@@ -4823,7 +5510,8 @@
    "src": "kmrb",
    "no": "2025-MF02188",
    "date": "2025-08-25",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2526136&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2526136&mi=1090",
+   "name": "토이 스토리"
   },
   "토이-스토리-영화": {
    "grade": 0,
@@ -4839,7 +5527,8 @@
    "src": "kmrb",
    "no": "2025-MF02188",
    "date": "2025-08-25",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2526136&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2526136&mi=1090",
+   "name": "토이 스토리 (영화)"
   },
   "파닥파닥": {
    "grade": 12,
@@ -4855,7 +5544,8 @@
    "src": "kmrb",
    "no": "2012-F472",
    "date": "2012-07-10",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=41190&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=41190&mi=1090",
+   "name": "파닥파닥"
   },
   "파묘": {
    "grade": 15,
@@ -4871,7 +5561,8 @@
    "src": "kmrb",
    "no": "2024-MF00277",
    "date": "2024-01-29",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2426810&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2426810&mi=1090",
+   "name": "파묘"
   },
   "패딩턴": {
    "title": "패딩턴",
@@ -4905,7 +5596,8 @@
    "src": "kmrb",
    "no": "2016-MF01276",
    "date": "2016-08-24",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1170128&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1170128&mi=1090",
+   "name": "〈패왕별희〉"
   },
   "퍼펙트-데이즈": {
    "grade": 12,
@@ -4921,13 +5613,15 @@
    "src": "kmrb",
    "no": "2024-MF00210",
    "date": "2024-01-22",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2425546&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2425546&mi=1090",
+   "name": "퍼펙트 데이즈"
   },
   "퍼펙트-블루": {
    "grade": 19,
    "src": "kobis",
    "date": "2004-05-26",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20040590"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20040590",
+   "name": "퍼펙트 블루"
   },
   "페르소나": {
    "grade": 19,
@@ -4943,11 +5637,34 @@
    "src": "kmrb",
    "no": "2012-F967",
    "date": "2012-12-13",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=52798&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=52798&mi=1090",
+   "name": "페르소나"
   },
   "페파-피그": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "페파 피그"
+  },
+  "포가튼-아일랜드": {
+   "title": "포가튼 아일랜드",
+   "name": "포가튼 아일랜드",
+   "grade": 12,
+   "axes": [
+    0,
+    0,
+    12,
+    0,
+    12,
+    0,
+    0
+   ],
+   "src": "kmrb",
+   "no": "2026-MF02452",
+   "date": "2026-08-24",
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2584349&mi=1090",
+   "alias": [
+    "Forgotten Island"
+   ]
   },
   "포드-v-페라리": {
    "title": "포드 V 페라리",
@@ -4999,7 +5716,8 @@
    "src": "kmrb",
    "no": "2026-MF03090",
    "date": "2026-11-02",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2601884&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2601884&mi=1090",
+   "name": "폭설 (미스터리 영화)"
   },
   "퐁네프의-연인들": {
    "grade": 19,
@@ -5015,7 +5733,8 @@
    "src": "kmrb",
    "no": "2014-MF01239",
    "date": "2014-11-12",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1066933&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1066933&mi=1090",
+   "name": "퐁네프의 연인들"
   },
   "푸른-상자-2기": {
    "grade": 12,
@@ -5032,21 +5751,43 @@
    "no": "2026-NFLX-07866",
    "date": "20261213",
    "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=ORS&rcvNo=32950&mi=1094",
-   "note": "자체등급분류 11건 중 11건의 등급 기준"
+   "note": "자체등급분류 11건 중 11건의 등급 기준",
+   "name": "푸른 상자 2기"
   },
   "풀-몬티": {
    "grade": 19,
    "src": "kobis",
    "date": "1998-04-11",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=19980120"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=19980120",
+   "name": "풀 몬티"
   },
   "프라이멀-페어": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "프라이멀 페어"
+  },
+  "프렌즈-위드-베네핏": {
+   "title": "프렌즈 위드 베네핏",
+   "name": "프렌즈 위드 베네핏",
+   "grade": 19,
+   "axes": [
+    19,
+    19,
+    0,
+    19,
+    0,
+    0,
+    19
+   ],
+   "src": "kmrb",
+   "no": "2011-F563",
+   "date": "2011-10-06",
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=30736&mi=1090"
   },
   "플라잉-위치": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "플라잉 위치"
   },
   "플로우": {
    "title": "플로우",
@@ -5070,11 +5811,13 @@
    "grade": 12,
    "src": "kobis",
    "date": "2004-11-17",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20040704"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20040704",
+   "name": "하나와 앨리스"
   },
   "하녀": {
    "grade": null,
-   "note": "1960년작(김기영)과 2010년작(임상수) 중 어느 작품인지 순위에서 알 수 없어요"
+   "note": "1960년작(김기영)과 2010년작(임상수) 중 어느 작품인지 순위에서 알 수 없어요",
+   "name": "하녀"
   },
   "하울의-움직이는-성": {
    "grade": 0,
@@ -5090,23 +5833,46 @@
    "src": "kmrb",
    "no": "2014-MF01265",
    "date": "2014-11-19",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1067814&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1067814&mi=1090",
+   "name": "하울의 움직이는 성"
   },
   "하이큐": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "하이큐!!"
+  },
+  "하트-오브-비스트": {
+   "title": "하트 오브 비스트",
+   "name": "하트 오브 비스트",
+   "grade": 12,
+   "axes": [
+    12,
+    0,
+    12,
+    12,
+    12,
+    12,
+    0
+   ],
+   "src": "kmrb",
+   "no": "2026-MF02722",
+   "date": "2026-09-16",
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2593503&mi=1090"
   },
   "학생회에도-구멍은-있다": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "학생회에도 구멍은 있다!"
   },
   "학원-베이비시터즈-anime-series": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "학원 베이비시터즈"
   },
   "할복": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "할복"
   },
   "해리가-샐리를-만났을-때": {
    "grade": 15,
@@ -5122,7 +5888,8 @@
    "src": "kmrb",
    "no": "2016-MF01776",
    "date": "2016-11-07",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1184651&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1184651&mi=1090",
+   "name": "해리가 샐리를 만났을 때"
   },
   "해운대-2009년-영화": {
    "grade": 12,
@@ -5138,7 +5905,26 @@
    "src": "kmrb",
    "no": "2009-F224",
    "date": "2009-06-29",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=9821&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=9821&mi=1090",
+   "name": "해운대 (2009년 영화)"
+  },
+  "해피-해피-브레드": {
+   "title": "해피 해피 브레드",
+   "name": "해피 해피 브레드",
+   "grade": 0,
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "src": "kmrb",
+   "no": "2012-F363",
+   "date": "2012-05-26",
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=41725&mi=1090"
   },
   "행복-목욕탕": {
    "grade": 12,
@@ -5154,11 +5940,31 @@
    "src": "kmrb",
    "no": "2016-MF02068",
    "date": "2016-12-19",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1188022&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1188022&mi=1090",
+   "name": "행복 목욕탕"
+  },
+  "행복한-사전": {
+   "title": "행복한 사전",
+   "name": "행복한 사전",
+   "grade": 0,
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "src": "kmrb",
+   "no": "2014-MF00017",
+   "date": "2014-01-07",
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1031995&mi=1090"
   },
   "헌터-헌터-2011": {
    "grade": null,
-   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요"
+   "note": "영등위와 KOBIS에서 이 작품의 등급을 찾지 못했어요",
+   "name": "헌터×헌터(2011)"
   },
   "헝거게임-50번째-추첨의-날": {
    "grade": 15,
@@ -5174,7 +5980,8 @@
    "src": "kmrb",
    "no": "2026-MF03156",
    "date": "2026-11-04",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2603692&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2603692&mi=1090",
+   "name": "헝거게임: 50번째 추첨의 날"
   },
   "헤어질-결심": {
    "grade": 15,
@@ -5190,7 +5997,8 @@
    "src": "kmrb",
    "no": "2022-MF01248",
    "date": "2022-05-30",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2315688&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2315688&mi=1090",
+   "name": "헤어질 결심"
   },
   "헥스-마녀왕국-디즈니-애니메이션": {
    "grade": 0,
@@ -5206,7 +6014,8 @@
    "src": "kmrb",
    "no": "2026-MF03238",
    "date": "2026-11-16",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2604022&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2604022&mi=1090",
+   "name": "헥스: 마녀왕국 (디즈니 애니메이션)"
   },
   "현기증": {
    "grade": 15,
@@ -5222,7 +6031,26 @@
    "src": "kmrb",
    "no": "2016-MF01142",
    "date": "2016-07-27",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1165754&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1165754&mi=1090",
+   "name": "현기증"
+  },
+  "호프": {
+   "title": "호프",
+   "name": "호프",
+   "grade": 15,
+   "axes": [
+    15,
+    0,
+    15,
+    15,
+    15,
+    0,
+    0
+   ],
+   "src": "kmrb",
+   "no": "2026-MF01917",
+   "date": "2026-07-01",
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2580517&mi=1090"
   },
   "화양연화": {
    "grade": 15,
@@ -5238,19 +6066,22 @@
    "src": "kmrb",
    "no": "2020-MF02866",
    "date": "2020-12-07",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2233775&mi=1090"
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2233775&mi=1090",
+   "name": "화양연화"
   },
   "회로": {
    "grade": 15,
    "src": "kobis",
    "date": "2026-07-08",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20050194"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=20050194",
+   "name": "회로"
   },
   "히로시마-내-사랑": {
    "grade": 19,
    "src": "kobis",
    "date": "2001-04-23",
-   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=19590001"
+   "url": "https://www.kobis.or.kr/kobis/mobile/mast/mvie/searchMovieDtl.do?movieCd=19590001",
+   "name": "히로시마 내 사랑"
   }
  }
 }

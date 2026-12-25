@@ -16,7 +16,7 @@ for (const [slug, name] of [...todo].slice(0, 60)) {
   try {
     const r = await fetch(`${BASE}/movie_search_v3?${new URLSearchParams({ serviceKey: KEY, pageNo: '1', numOfRows: '20', title })}`, { signal: AbortSignal.timeout(20000) }); if (!r.ok) throw new Error(`HTTP ${r.status}`);
     const hit = parse(await r.text()).filter((x) => squash(x.title) === squash(title) && x.grade !== null); if (hit.length !== 1) { console.log(`건너뜀 ${title}: 같은 제목 ${hit.length}건`); continue; }
-    const h = hit[0]; ratings.works[slug] = { title: h.title, grade: h.grade, ...(h.axes.every((v) => v !== null) ? { axes: h.axes } : {}), src: 'kmrb', note: '제목이 같은 등급 기록 하나와 자동으로 맞춘 값', no: h.no, date: h.date, url: 'https://www.data.go.kr/data/15127668/openapi.do' }; n += 1;
+    const h = hit[0]; ratings.works[slug] = { title: h.title, name, grade: h.grade, ...(h.axes.every((v) => v !== null) ? { axes: h.axes } : {}), src: 'kmrb', note: '제목이 같은 등급 기록 하나와 자동으로 맞춘 값', no: h.no, date: h.date, url: 'https://www.data.go.kr/data/15127668/openapi.do' }; n += 1;
   } catch (e) { console.warn(`${title}: ${String(e.message).replaceAll(KEY, '')}`); }
 }
 if (n) { ratings.checkedAt = today; await writeFile('data/ratings.json', `${JSON.stringify(ratings, null, 1)}\n`); } console.log(`새 등급 ${n}편 저장, 남은 작품 ${todo.size - n}편`);
