@@ -1,0 +1,14 @@
+{
+  "name": "play-ok",
+  "version": "1.0.0",
+  "private": true,
+  "description": "틀어도 돼요? AI 추천 영화·애니를 영등위 내용정보로 상황별 판정하는 정적 웹서비스",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "fetch": "node scripts/fetch-genrank.mjs && node scripts/fetch-ratings.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.mjs",
+    "start": "npm run build && node scripts/serve.mjs"
+  }
+}

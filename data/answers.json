@@ -1,0 +1,12 @@
+{
+ "week": "2026-12-20",
+ "answers": 18,
+ "works": 157,
+ "silent": 140,
+ "danger": {
+  "parents": 5,
+  "crush": 12,
+  "kid": 58,
+  "alone": 6
+ }
+}
