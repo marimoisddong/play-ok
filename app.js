@@ -1,4 +1,4 @@
-import { CATS, TARGETS, AGES, ruleOf, encodeCut, decodeCut, readAnswer } from './core.js';
+import { CATS, TARGETS, AGES, ruleOf, encodeCut, decodeCut, readAnswer, exampleText } from './core.js';
 import { factView, leadView, screenView, moversView, rankList, gradeGap, questionView, resultView, rulesView, errorView, ticketSvg } from './view.js';
 
 const $ = (s) => document.querySelector(s);
@@ -49,12 +49,11 @@ async function copy(text, ok) {
   try { await navigator.clipboard.writeText(text); toast(ok); } catch { const t = document.createElement('textarea'); t.value = text; document.body.append(t); t.select(); const d = document.execCommand('copy'); t.remove(); toast(d ? ok : '복사하지 못했어요. 주소창의 링크를 복사해 주세요.'); }
 }
 const shareUrl = () => { const base = document.querySelector('link[rel=canonical]')?.href; const here = /^https?:/.test(location.href) ? location.origin + location.pathname : base; return `${here}${query()}`; };
-const EXAMPLE = (d) => `부모님이랑 주말에 보기 좋은 영화 추천이에요.\n${['기생충', '국제시장', '올드보이', '인투치블', '헤어질-결심'].filter((s) => d.works[s]).map((s, i) => `${i + 1}. ${d.works[s].n}: 작품성과 재미를 모두 갖춘 영화`).join('\n')}`;
 const actions = {
   more() { st.more = true; render(); $('#ranks li:nth-child(11) a')?.focus(); },
   uncut() { st.cut = null; render(); $('#cuts select').focus(); },
   retry() { $('#result').innerHTML = '<p class="hint" role="status">다시 불러오는 중이에요.</p>'; start(); },
-  sample() { if (!data) return toast('작품 자료를 불러온 뒤에 쓸 수 있어요.'); $('#text').value = EXAMPLE(data); run(); },
+  sample() { if (!data) return toast('작품 자료를 불러온 뒤에 쓸 수 있어요.'); $('#text').value = exampleText(data); run(); },
   reask() { copy($('#asktext').textContent, '문장을 복사했어요. 쓰는 AI에 붙여 넣어 보세요.'); },
   share() { copy(shareUrl(), '결과 링크를 복사했어요.'); },
   async ticket() {
@@ -63,7 +62,7 @@ const actions = {
       const c = document.createElement('canvas'); c.width = 1080; c.height = 1350; c.getContext('2d').drawImage(img, 0, 0);
       const blob = await new Promise((r) => c.toBlob(r, 'image/png')); const file = new File([blob], 'play-ok-ticket.png', { type: 'image/png' });
       if (navigator.canShare?.({ files: [file] })) { try { await navigator.share({ files: [file], text: '틀어도 돼요?' }); return; } catch (e) { if (e.name === 'AbortError') return; } }
-      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = file.name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); toast('경보 티켓을 저장했어요.');
+      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = file.name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); toast('티켓을 저장했어요.');
     } catch { toast('이미지를 만들지 못했어요. 결과 링크를 써 주세요.'); }
   },
 };

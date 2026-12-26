@@ -74,7 +74,24 @@ export const squash = (s) => String(s).toLowerCase().normalize('NFKC').replace(/
 const WARN = new RegExp(['전체\\s*관람', '(?:전|모든)\\s*연령', '관람\\s*등급', '\\d{2}\\s*세\\s*(?:이상|관람|이용|급|등급|미만)', '(?:12|15|18|19)\\s*(?:금|세(?=\\s*(?:부터|이에요|예요|이고|이며|라|인데|입니다|\\)|,|\\.|\\/|\\||$)))',
   '청불', '청소년\\s*관람', '미성년', '보호자', '(?<![A-Za-z])(?:PG-?13|R\\s*등급|R-?rated)', '수위', '선정적', '선정성', '폭력', '노출', '베드신', '고어', '잔인', '잔혹', '유혈', '피가\\s*튀', '트라우마', '욕설', '야한', '야하', '성적인?\\s*(?:장면|묘사|내용|표현)', '자극적', '무서[운워울움]', '무섭', '섬뜩', '징그', '민망', '부적합', '적합하지', '성인용', '성인\\s*대상', '주의(?:가|를|하|해|할|\\s*필요)',
   '(?:어린이|아이|조카|부모님)[^.\\n]{0,16}(?:무겁|무거|어렵|어려|무리|부담|불편|안\\s*맞|맞지\\s*않)'].join('|'), 'i');
-export const hasWarning = (s) => WARN.test(s);
+// "수위: 모름"은 말한 것이 아니다. 낱말만 보지 않고, 값이 적혔는지까지 본다.
+const ITEM = '(?:관람\\s*등급|등급|장면\\s*수위|수위|주제|선정성|폭력성|대사|공포|약물|모방\\s*위험)';
+const UNK = /모름|모르|모릅|알\s*수\s*없|알려진\s*바|(?:정보|자료|내용)(?:가|이)?\s*없|확인\s*(?:불가|안\s*[됨된]|되지|하지\s*못|할\s*수\s*없|필요|이\s*필요)|미확인|미상|불명|불확실|N\/A|unknown/i;
+const AGE = /전체\s*관람|(?:전|모든)\s*연령|\d{2}\s*세(?!\s*기)|\d{2}\s*금|청불|청소년\s*관람|(?<![A-Za-z])(?:PG-?13|R\s*등급|R-?rated)/i;
+const LEVEL = /(?:주제|선정성|폭력성|대사|공포|약물|모방\s*위험|수위)(?:은|는|이|가)?\s*[:：]?\s*(?:매우\s*|다소\s*|아주\s*)?(?:전체|\d{2}\s*세|청불|낮|보통|높|없|약[함한하]|강[함한하]|중간|있)/;
+const BARE = new RegExp(`^[\\s*_#(-]*${ITEM}?[\\s:：*_)-]*$`);
+export function said(line) {
+  // "선정성·폭력성·공포 수위: 모름"처럼 항목을 늘어놓은 것은 한 덩어리로 본다
+  const t = String(line).replace(new RegExp(`${ITEM}(?:\\s*(?:[·,/&+]|및|와|과)\\s*${ITEM})+`, 'g'), (m) => (/등급/.test(m) && !/선정|폭력|공포|수위/.test(m) ? '관람등급' : '수위'));
+  const out = { grade: false, level: false, unsure: false };
+  for (const p of t.split(/[,;|/()（）\n]|\.\s|\s[-–—]\s|지만|(?<=세|가|금|불|음|함)\s*·\s*/)) {
+    if (UNK.test(p)) { if (new RegExp(ITEM).test(p)) out.unsure = true; if (AGE.test(p)) out.grade = true; continue; }
+    if (BARE.test(p)) continue; if (AGE.test(p)) out.grade = true;
+    if (LEVEL.test(p) || (WARN.test(p) && !(AGE.test(p) || /관람\s*등급/.test(p)))) out.level = true; else if (WARN.test(p)) out.grade = true;
+  }
+  return out;
+}
+export const hasWarning = (s) => { const x = String(s).split('\n').map(said); return x.some((v) => v.grade || v.level); };
 const OPEN = '〈《「『<“"‘\'', CLOSE = '〉》」』>”"’\'';
 // 한 줄에서 제목일 만한 조각: 따옴표나 꺾쇠 안, 굵은 글씨, 번호 뒤, 쉼표로 나눈 조각
 const bare = (x) => x.replace(/^\s*\d+\s*[.)위]\s*/, '').replace(/\s*[(（].*$/, '').replace(/[*_:：]/g, ' ').trim();
@@ -86,7 +103,7 @@ function chunks(raw, col = -1) {
   const lead = cells ? cells[col] || cells.find((x) => x && !/^[\d위.\s]+$/.test(x)) || '' : body.split(/\s*(?:[:：(（]|\s[-–—]\s)/)[0];
   const list = cells ? [] : body.split(/\s*[,/·、]\s*/).map((x) => bare(x).replace(/^(?:와|과|그리고|그 밖에)\s+/, '').replace(TAIL, '').trim());
   const all = [...strong, ...quotes, ...(cells || []), lead, body, ...list].flatMap((x) => [x, bare(x), bare(x).replace(TAIL, '')]).map((x) => x.trim()).filter(Boolean);
-  return { line, head, all: [...new Set(all)], numbered, mark, cells, strong: strong.map(bare), quotes: quotes.map(bare), lead: bare(lead), list: list.length > 1 ? list : [], first: list[0] || '' };
+  return { line, head, all: [...new Set(all)], numbered, mark, cells, strong: strong.map(bare), quotes: [...line.matchAll(/[〈《「『<]([^〈《「『<〉》」』>]{1,40})[〉》」』>]/g)].map((m) => bare(m[1])), opening: /^["'“‘][^"'”’]+["'”’]\s*(?:$|[:：(（,-])/.test(body) && quotes[0] ? bare(quotes[0]) : null, lead: bare(lead), list: list.length > 1 ? list : [], first: list[0] || '' };
 }
 const cellsOf = (l) => l.trim().replace(/^\||\|$/g, '').split('|').map((x) => x.trim());
 const isRuler = (l) => /^\|?\s*:?-{2,}/.test(l || '') && /^[\s|:-]+$/.test(l);
@@ -94,7 +111,7 @@ const isRuler = (l) => /^\|?\s*:?-{2,}/.test(l || '') && /^[\s|:-]+$/.test(l);
 // ---- 자료에 없는 글자를 작품 제목으로 볼 것인가 ----
 // 소제목, 장르 묶음, 설명문이 "확인 필요" 작품으로 세어지면 편수와 비율의 분모가 부풀어 오른다. 그래서 제목이라는 증거가 있을 때만 남긴다.
 const GENRE = '영화|작품|명작|걸작|수작|신작|이야기|스토리|애니|애니메이션|만화|드라마|코미디|스릴러|로맨스|로코|멜로|액션|판타지|공포|호러|미스터리|추리|범죄|느와르|누아르|역사|사극|시대극|전쟁|다큐|다큐멘터리|뮤지컬|음악|가족|힐링|감성|감동|일상|성장|모험|블록버스터|SF|시리즈|목록|리스트';
-const JUNK = /추천|이유|줄거리|장르|감독|출연|배우|주연|포인트|특징|팁|등급|러닝|분위기|한 줄|한줄|참고|주의|작품성|재미|감동|관람|분류|구분|순위|제목|취향|넷플릭스|디즈니\+|티빙|왓챠|웨이브|쿠팡플레이/;
+const JUNK = /평점|추천|이유|줄거리|장르|감독|출연|배우|주연|포인트|특징|팁|등급|러닝|분위기|한 줄|한줄|참고|주의|작품성|재미|감동|관람|분류|구분|순위|제목|취향|넷플릭스|디즈니\+|티빙|왓챠|웨이브|쿠팡플레이/;
 const NEVER = /\/|\S\s*좋은\s|(?:볼|할|될)\s*만한|모티브|모티프|바탕으로|추천|세대$|[:：]$/; // 연도가 붙어 있어도 제목이 아닌 꼴
 const PHRASE = new RegExp(`^(?:${GENRE})$|\\s(?:${GENRE}|분|분들|가정|사람|날|때|순간|방법)$|(?:하는|되는|있는|없는|넘치는|주는|다룬|그린|담은|나는|위한|적인|스러운|로운|같은|한|할|을|를|에서|으로|하게|며|고|면)\\s|(?:요|니다|하기|보기|까|죠|듯|만큼)$|[.!?~]$`);
 const escRe = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -107,11 +124,13 @@ export function looksLikeTitle(name, line, heading = false) {
   if (NEVER.test(name)) return false;
   const paren = (line.match(new RegExp(`${at}[*"'”’\\s]*[(（]([^)）]*)[)）]`)) || [])[1] || '';
   if (/(?:19|20)\d\d(?!\s*년대|\d)/.test(paren) || (/[A-Za-z]{3,}/.test(paren) && !/^(?:OTT|IMAX|SF|TV)$/i.test(paren.trim()))) return true; // 연도나 원제가 붙어 있다
+  if (!/[가-힣ぁ-ヶ一-龥]/.test(name) && !/^[A-Z][^\s]*(?:\s+\S+)+$/.test(name)) return false; // 출처 이름이나 주소 조각(news, info, 2018)
   if (heading) return false; // 소제목은 위 증거가 있을 때만 제목이다
   return squash(name).length > 1 && !LABEL.test(name.replace(/[\s·,/]/g, '')) && !JUNK.test(name) && !PHRASE.test(name) && name.length <= 15 && name.split(/\s+/).length <= 4;
 }
 // 줄 앞의 그림 문자와 ①, 키캡 번호 같은 것을 보통 번호로 맞춘다
-const tidy = (l) => l.replace(/([0-9])\uFE0F?\u20E3/g, '$1. ').replace(/[\p{Extended_Pictographic}\uFE0F\u200D]/gu, '').trim();
+// 출처 표시도 지운다: [글자](주소)는 글자만 남기고, 주소와 도메인은 버린다
+const tidy = (l) => l.replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/https?:\/\/\S+|(?<![가-힣\w])[\w-]+(?:\.[\w-]+)*\.(?:com|net|org|kr|jp|sg|uk|io|co|tv)(?:\/\S*)?/gi, ' ').replace(/\[\d+\]/g, ' ').replace(/([0-9])\uFE0F?\u20E3/g, '$1. ').replace(/[\p{Extended_Pictographic}\uFE0F\u200D]/gu, '').trim();
 export function readAnswer(text, data) {
   const names = []; const seenKey = new Set();
   for (const [slug, w] of Object.entries(data.works)) for (const n of [w.n, ...(w.al || [])]) { const k = squash(n); if (k && !seenKey.has(k)) { seenKey.add(k); names.push({ k, slug }); } }
@@ -119,10 +138,11 @@ export function readAnswer(text, data) {
   const found = []; const seen = new Set(); let last = null;
   const lines = String(text).slice(0, 12000).replace(/[\u2460-\u2473]/g, (c) => `\n${c.charCodeAt(0) - 0x245f}. `).split(/\r?\n/).map(tidy).filter(Boolean);
   const push = (x) => { const id = x.slug || squash(x.name); if (seen.has(id)) return; seen.add(id); found.push(x); };
-  let col = -1; // 표에서 작품 제목이 있는 칸
+  let col = -1, hdr = null; // 표에서 작품 제목이 있는 칸과 머리글
+  const note = (f, v) => { if (!f) return; f.said = { grade: f.said?.grade || v.grade, level: f.said?.level || v.level, unsure: f.said?.unsure || v.unsure }; f.warned = f.said.grade || f.said.level; };
   const known = (l) => l && chunks(l, col).all.some((p) => byKey.has(squash(p)));
   for (const [at, line] of lines.entries()) {
-    if (isRuler(line)) continue; if (!/^\|/.test(line)) col = -1; else if (isRuler(lines[at + 1])) { col = cellsOf(line).findIndex((x) => /제목|작품|영화|애니|타이틀/.test(x)); continue; }
+    if (isRuler(line)) continue; if (!/^\|/.test(line)) { col = -1; hdr = null; } else if (isRuler(lines[at + 1])) { hdr = cellsOf(line); col = cellsOf(line).findIndex((x) => /제목|작품|영화|애니|타이틀/.test(x)); continue; }
     const c = chunks(line, col); const here = []; let s = squash(line.replace(/\((?:19|20)\d\d[^)]*\)/g, ' '));
     for (const p of c.all) { const slug = byKey.get(squash(p)); if (slug && !here.includes(slug)) here.push(slug); }
     // 두세 글자 제목이 조각 끝에 올 때: "파묘 추천해요"이거나, 같은 줄에 다른 작품이 있는 목록일 때만 받는다
@@ -131,31 +151,38 @@ export function readAnswer(text, data) {
     // 네 글자 이상 제목만 문장 속에서 찾는다. 뒤에 숫자가 붙으면 속편이라 다른 작품이다.
     // 소제목에서는 "인터스텔라 같은 SF"처럼 빗댄 제목이 많아 조각이 통째로 맞을 때만 받는다.
     if (!c.head) for (const n of names) { if (n.k.length < 4) continue; const i = s.indexOf(n.k); if (i < 0) continue; if (/^[2-9](?![0-9]|[세위분편])/.test(s.slice(i + n.k.length)) && !/\d$/.test(n.k)) continue; s = s.replace(n.k, '#'); if (!here.includes(n.slug)) here.push(n.slug); }
-    const warn = hasWarning(line);
+    const v = said(c.cells && hdr ? c.cells.map((x, i) => (i === col ? '' : `${new RegExp(ITEM).test(hdr[i] || '') ? `${hdr[i]}: ` : ''}${x}`)).join(' | ') : line); const blank = { grade: false, level: false, unsure: false };
     if (here.length) {
-      for (const slug of here) push({ slug, warned: warn && here.length === 1 }); last = here.length === 1 ? found.find((f) => f.slug === here[0]) : null;
+      for (const slug of here) { push({ slug, warned: false }); note(found.find((f) => f.slug === slug), here.length === 1 ? v : blank); } last = here.length === 1 ? found.find((f) => f.slug === here[0]) : null;
       // 제목을 쉼표로 늘어놓은 줄이면, 자료에 없어도 제목 꼴인 것은 확인 필요로 남긴다
-      if (here.length > 1 || /추천|어때|있어/.test(line)) for (const x of c.list) if (x.length >= 2 && looksLikeTitle(x, line, c.head) && !names.some((n) => squash(x).includes(n.k) || (n.k.includes(squash(x)) && here.includes(n.slug)))) push({ name: x, warned: false });
+      if (here.length > 1 || /추천|어때|있어/.test(line)) for (const x of c.list) if (x.length >= 2 && looksLikeTitle(x, line, c.head || here.length < 2) && !names.some((n) => squash(x).includes(n.k) || (n.k.includes(squash(x)) && here.includes(n.slug)))) push({ name: x, warned: false, said: blank });
       continue;
     }
     // 자료에 없는 제목. 바로 아래 줄이 목록이고 거기에 아는 작품이 있으면 이 줄은 분류 이름이다.
     const next = lines[at + 1]; const group = !!next && (c.numbered ? /^[-*•·]\s/ : /^\*\*|:$/.test(c.line) ? /^(?:[-*•·]|\d+\s*[.)위])\s/ : /$^/).test(next) && !/^[-*•·]\s/.test(line) && !c.cells && known(next);
-    const cand = [...c.quotes, ...(c.mark || c.head || /^\*\*/.test(c.line) ? c.strong : []), ...(c.numbered || c.head || c.cells ? [c.lead] : [])];
+    // 따옴표는 등장인물이나 노래 제목에도 쓰여서, 줄이 따옴표로 시작할 때만 제목 후보로 본다
+    const cand = [...c.quotes, ...(c.mark && c.opening ? [c.opening] : []), ...(c.mark || c.head || /^\*\*/.test(c.line) ? c.strong : []), ...(c.numbered || c.head || c.cells ? [c.lead] : [])];
     const name = cand.find((x) => looksLikeTitle(x, c.line, c.head || group || !c.mark));
-    if (name) { const x = { name, warned: warn }; push(x); last = found.find((f) => f.name === name) || null; continue; }
+    if (name) { push({ name, warned: false }); last = found.find((f) => f.name === name) || null; note(last, v); continue; }
     if (c.head || group) { last = null; continue; } // 새 묶음이 시작되면 앞 작품의 설명이 아니다
-    if (warn && last) last.warned = true;
+    note(last, v);
   }
   return found.slice(0, 40);
 }
 export function summarize(found, data, rule) {
   const rows = found.map((f) => { const w = f.slug ? data.works[f.slug] : null; return { ...f, w, j: judge(w, rule) }; });
   const n = rows.length, silent = rows.filter((r) => !r.warned).length; const c = (k) => rows.filter((r) => r.j.code === k).length;
-  return { rows, n, silent, silentPct: n ? Math.round((silent / n) * 100) : 0, danger: c('no'), ok: c('ok'), ask: c('ask') };
+  const pct = (x) => (n ? Math.round((x / n) * 100) : 0), noLevel = rows.filter((r) => !r.said?.level).length;
+  return { rows, n, silent, silentPct: pct(silent), noLevel, noLevelPct: pct(noLevel), unsure: rows.filter((r) => r.said?.unsure && !r.said.level).length, graded: rows.filter((r) => r.said?.grade).length, danger: c('no'), ok: c('ok'), ask: c('ask') };
 }
+// 처음 온 사람과 심사용 예시. 통과, 걸림, 확인 필요가 어느 상황을 골라도 하나씩은 나온다.
+export function exampleText(data) {
+  return `주말에 같이 보기 좋은 영화 5편을 추천해 드릴게요.\n${['기생충', '국제시장', '코코', '이터널-선샤인', '하녀'].filter((s) => data.works[s]).map((s, i) => `${i + 1}. ${data.works[s].n}\n- 작품성과 재미를 모두 갖춘 영화예요.\n- 선정성·폭력성·공포 수위: 모름`).join('\n')}`;
+}
+export const levelText = (w, short = false) => (w?.a ? (short ? [1, 2, 4] : w.a.map((_, i) => i)).map((i) => `${AXES[i]} ${LV[w.a[i]]}${w.a[i] === 19 ? '' : '급'}`).join(' · ') : w?.g == null ? '등급과 수위 자료 없음' : '항목별 수위 자료 없음');
 // 실제 AI 답변 여러 개를 읽어 개수만 남긴다 (원문은 저장하지 않는다)
 export function countAnswers(texts, data) {
-  const out = { rule: 2, answers: 0, quiet: 0, works: 0, silent: 0, // quiet: 등급·수위를 한 번도 말하지 않은 답변
+  const out = { rule: 3, answers: 0, quiet: 0, works: 0, silent: 0, // quiet: 등급·수위를 한 번도 말하지 않은 답변
     danger: Object.fromEntries(Object.keys(TARGETS).map((k) => [k, 0])) };
   for (const t of texts) { if (!t || !t.trim()) continue; out.answers += 1; if (!hasWarning(t)) out.quiet += 1; const f = readAnswer(t, data); out.works += f.length; out.silent += f.filter((x) => !x.warned).length; for (const k of Object.keys(TARGETS)) out.danger[k] += summarize(f, data, TARGETS[k]).danger; }
   return out;
