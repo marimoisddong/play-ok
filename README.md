@@ -1,8 +1,37 @@
 # 틀어도 돼요?
 
-**한 줄 정의: AI가 추천한 영화·애니 글을 붙여 넣으면, 부모님·썸남썸녀·조카 옆에서 틀어도 되는지 영상물등급위원회 내용정보로 미리 검열하는 웹서비스.**
+**금요일 밤 부모님 거실 TV 앞, AI가 추천한 영화의 재생을 누르기 10초 전. 추천 글을 붙여 넣으면 영상물등급위원회 내용정보로 "상영 허가 / 상영 불가"를 찍어 주는 검열기입니다.**
 
-바로 열기: https://marimoisddong.github.io/play-ok/ (GenRank 2027 개발 트랙, 참가번호 0170)
+바로 열기: https://marimoisddong.github.io/play-ok/ (GenRank 2027 개발 트랙, 참가번호 0170). 썸남·썸녀와 자취방에서 틀기 1분 전, 조카가 소파에 올라앉은 순간, 혼자 이불 덮은 밤 12시에도 기준을 바꿔 씁니다.
+
+## 실행 순서
+
+```bash
+npm install && npm test && npm run build     # Node 20 이상, 의존성 0개. dist/ 에 정적 HTML 생성
+GENRANK_API_KEY=발급받은_키 node scripts/fetch-genrank.mjs   # 새 주 순위와 답변 받기
+npm start                                    # http://localhost:4174
+```
+
+## 호출하는 GenRank.com API (`https://www.genrank.com/api/v2`, `Authorization: Bearer $GENRANK_API_KEY`)
+
+| 경로 | 파라미터 | 쓰는 곳 |
+|---|---|---|
+| `GET /categories/{key}/rankings` | `key` = `content-film`, `content-film-korean`, `content-film-japanese`, `content-film-hollywood`, `content-film-european`, `content-film-animated`, `content-tv-anime`, `limit=50` | 민망 지수 순위, 새로 뜬 작품, 대신 볼 작품 |
+| `GET /questions/{slug}/results` | 상황을 물은 질문 7개(`data/questions.json`), `language=ko` | AI가 실제로 추천한 작품 판정, 등급을 안 적은 비율 |
+
+## 휴대폰 화면: 모든 스타일은 [`src/style.css`](src/style.css) 한 파일, 390px 기준
+
+```css
+:root{--bg:#0d0f14;--panel:#161a21;--ink:#f3f0e6;--t2:16px;--tap:56px}   /* 불 끈 거실, 본문 16px, 누르는 곳 56px */
+.scr{--panel:#f6f3ea;--ink:#17191c}                                       /* 켜진 스크린: 입력칸과 판정만 종이색 */
+@media (max-width:640px){.wrap{padding:0 var(--s4)}.act .btn{flex:1 1 100%}}   /* 좌우 16px, 한 줄에 버튼 하나 */
+```
+
+| 첫 화면: 바로 붙여 넣기 | 판정 결과 | 보관함과 알림 | 공유 티켓 1080×1350 |
+|---|---|---|---|
+| ![불 끈 거실의 밝은 스크린 안에 입력칸, 누구랑 볼지 버튼 네 개, 판정하기가 있는 화면](docs/1-first.png) | ![상영 불가 도장과 음량 막대처럼 생긴 거실 민망 지수 87](docs/2-result.png) | ![담아 둔 작품과 금·토 밤 9시 캘린더 알림 버튼](docs/3-box.png) | ![AI가 부모님 앞에서 기생충 틀라고 함, 상영 불가 티켓](docs/4-ticket.png) |
+
+320, 360, 390, 430, 768, 1280px에서 **가로 넘침 0px**, axe-core WCAG 2.1 AA 위반 0건(2026-12-27, Chromium). 색은 판정에만 쓰고(빨강, 초록, 호박색) 글자로도 적습니다. 아이콘은 직접 그린 SVG입니다. [넓은 화면](docs/5-desktop.png)
 
 <!-- case:start -->
 **돌려 본 사례(첫 화면의 "예시 글로 해 보기", 부모님 기준. AI 답변 모양으로 직접 쓴 글):** 추천 5편 모두 수위는 "모름" → 영등위 자료로 **걸림 1편, 통과 2편, 확인 필요 2편**
@@ -16,83 +45,44 @@
 | 하녀 | 모름 | 등급을 찾지 못함 | 확인 필요 |
 <!-- case:end -->
 
-## 실행 순서
+## 이 앱에만 있는 것
 
-```bash
-npm install        # Node 20 이상, 의존성 0개
-npm test           # 판정 규칙, 글 읽기, 자료, 정적 페이지 검사
-npm run build      # dist/ 에 정적 HTML 생성
-GENRANK_API_KEY=발급받은_키 node scripts/fetch-genrank.mjs   # 새 주 순위와 답변 받기
-npm start          # http://localhost:4174 에서 확인
-```
-
-## 호출하는 GenRank.com API 경로
-
-`scripts/fetch-genrank.mjs`가 부릅니다. 기준 주소 `https://www.genrank.com/api/v2`, 인증 `Authorization: Bearer $GENRANK_API_KEY`.
-
-| 경로 | 파라미터 | 쓰는 값 | 쓰는 곳 |
-|---|---|---|---|
-| `GET /categories/{key}/rankings` | `key` = `content-film`, `content-film-korean`, `content-film-japanese`, `content-film-hollywood`, `content-film-european`, `content-film-animated`, `content-tv-anime` / `language=ko` / `limit=50` | `rankings[].rank, name, slug, previous_rank`, `week_start` | 첫 통과 순위, 탈락률, 대신 볼 작품 |
-| `GET /questions/{slug}/results` | 상황을 물은 질문 7개(`film-korean-best-general-6`, `film-hollywood-best-general-3`, `film-best-general` 등, 목록은 `data/questions.json`) / `language=ko` | `responses[].response_text`, `question.text` | 추천된 작품 판정, 등급을 안 적은 비율 |
-
-429와 5xx는 기다렸다 다시 부르고, 실패하면 지난 자료를 지킵니다. 답변 원문은 저장하지 않고 개수만 남깁니다.
-
-## 휴대폰 화면 (`src/style.css`, 390px 기준)
-
-```css
-:root{--t2:16px;--t4:23px;--s2:8px;--s4:16px;--tap:48px}      /* 본문 16px, 여백 4의 배수, 버튼 48px */
-@media (max-width:640px){.wrap{padding:0 var(--s4)}.act .btn{flex:1 1 100%}}   /* 좌우 16px, 한 줄 버튼 */
-```
-
-| 첫 화면 | 붙여 넣은 결과 | 작품 페이지 | 판정 티켓 저장 |
-|---|---|---|---|
-| ![거실 스크린에 큰 숫자가 뜨고 소파에 고른 사람들이 앉아 있으며, 바로 아래에서 누구랑 볼지 고르고 글을 붙여 넣는 화면](docs/1-first.png) | ![스크린에 상영 불가 도장이 찍히고 걸린 작품의 이유와 대신 볼 작품이 나온 화면](docs/2-result.png) | ![작품의 상황별 판정과 항목별 심의표, GenRank 원본 링크](docs/3-work.png) | ![상영 불가 도장이 찍힌 거실 민망 경보 티켓](docs/4-ticket.png) |
-
-첫 화면은 어두운 거실의 스크린입니다. 누구와 볼지 고르면 소파에 앉은 사람이 바뀌고, 판정하면 필름이 지나간 뒤 "상영 불가" 도장이 찍힙니다(움직임 줄이기 설정이면 바로 표시).
-
-320, 360, 390, 430, 768, 1280px에서 가로 넘침 0px, axe-core WCAG 2.1 AA 위반 0건(2026-12-26, Chromium). [넓은 화면](docs/5-desktop.png)은 왼쪽에서 붙여 넣고 오른쪽에서 봅니다.
+1. **거실 민망 지수(0~100)**: 영등위 일곱 항목을 상황마다 다른 무게로 더합니다(`awkward()`). 통과는 0~59, 하나라도 걸리면 60부터입니다. 무게는 우리가 정했고, 수위 자료가 없으면 계산하지 않습니다. [이번 주 순위](https://marimoisddong.github.io/play-ok/awkward/)
+2. **AI 글을 통째로 읽습니다**: 제목을 찾고 등급·수위를 안 적은 비율을 셉니다(`readAnswer()`). 걸린 작품 옆에 통과작을 붙이고, 빠뜨린 조건을 채운 다시 물을 문장을 만듭니다(`askText()`).
+3. **다시 올 이유**: 통과작을 담는 보관함(`localStorage`, 올 때마다 새 순위로 다시 판정), 금·토 밤 9시 캘린더 알림(`alarm/*.ics`), 화요일마다 바뀌는 순위.
 
 <!-- facts:start -->
 ## 데이터에서 찾은 사실 (측정 주 2026-12-20)
 
 **AI에게 "가족이랑 같이 보기 좋은 한국 영화 추천해 줘"라고 물었더니, 판정할 수 있는 30편 중 23편이 전체관람가가 아니었습니다.** 초등 고학년 기준은 28편 중 **14편**, 중학생 기준은 28편 중 **4편**입니다.
 
-**같은 15세 139편 중 45편은 선정성도 15세급, 94편은 12세급 이하입니다.** 영등위가 항목별로 매긴 값이라 우리 기준과 상관없는 사실이고, 부모님과 볼 때 등급 숫자만 믿으면 놓치는 부분입니다.
+**같은 15세 140편 중 45편은 선정성도 15세급, 95편은 12세급 이하입니다.** 영등위가 항목별로 매긴 값이라 우리 기준과 상관없는 사실이고, 부모님과 볼 때 등급 숫자만 믿으면 놓치는 부분입니다.
 
 | 누구랑 | 실제로 물은 질문 | 걸린 작품 | 선을 한 단계 풀면 | 조이면 |
 |---|---|---|---|---|
 | 썸남·썸녀 | 할리우드 로맨틱 코미디 영화 추천해 줘 | 13편 중 **7편** | 12편 중 **2편** | 16편 중 **16편** |
 | 혼자 밤에 | 요즘 볼 만한 영화 추천해 줘 | 31편 중 **9편** | 31편 중 **1편** | 31편 중 **22편** |
 
-- 작품 582편 중 등급 532편, 항목별 수위 447편을 확인했습니다. 못 찾은 작품은 분모에서 빼고 화면에 몇 편인지 적습니다.
+- 작품 582편 중 등급 532편, 항목별 수위 448편을 확인했습니다. 못 찾은 작품은 분모에서 빼고 화면에 몇 편인지 적습니다.
 - AI 답변 42개가 작품을 276번 추천하면서 **251번(90%)**은 등급도 수위도 말하지 않았습니다. 답변 전체에서 한 번도 말하지 않은 것은 26개입니다. `hasWarning()`은 애매한 말도 언급으로 쳐서 비율이 부풀지 않게 합니다.
 - 계산: `src/view.js`의 `leadView()`, `src/core.js`의 `summarize()`, `sameGrade()`, `shiftRule()`. AI 서비스끼리는 비교하지 않습니다. 이 단락은 `scripts/readme.mjs`가 자동으로 씁니다.
 <!-- facts:end -->
-
-## 단순 등급 검색기와 다른 점
-
-1. 제목 하나를 찾는 대신 **AI가 써 준 글을 통째로** 읽어 작품을 찾고, 등급·수위를 안 적은 비율을 셉니다(`readAnswer()`).
-2. 등급 하나가 아니라 영등위의 **일곱 항목**(주제, 선정성, 폭력성, 대사, 공포, 약물, 모방위험)을 상황과 조카 나이마다 다른 선으로 자릅니다(`TARGETS`, `AGES`, `judge()`).
-3. 걸린 작품 옆에 같은 분야의 통과작을 붙이고(`alternatives()`), AI가 빠뜨린 조건을 채운 **다시 물을 문장**을 만들어 줍니다(`askText()`).
-
-통과선은 우리가 정한 값입니다. 그래서 한 단계 풀고 조였을 때의 숫자를 함께 보여 주고, 화면에서 바꿀 수 있게 했습니다.
 
 ## 자료와 출처
 
 | 파일 | 내용 | 출처 |
 |---|---|---|
-| `data/rankings.json` | 7개 분야 순위 | GenRank.com. 첫 자료는 공개 분야 페이지, 이후 API |
+| `data/rankings.json`, `data/questions.json`, `data/answers.json` | 7개 분야 순위, 질문 7개에 나온 작품, 답변 집계(원문은 저장하지 않음) | GenRank.com |
 | `data/ratings.json` | 작품별 등급과 항목별 수위, 출처 주소 | 영상물등급위원회(공공누리 자유 이용), KOBIS |
-| `data/questions.json` | GenRank 질문 7개에 나온 작품 | GenRank 질문 페이지 |
 
-- 항목별 수위가 없는 옛 작품은 전체관람가가 아니면 "확인 필요"로 둡니다. 옛 등급은 기준이 달라 2003년 〈주온〉도 12세였습니다.
-- TV 애니는 OTT 자체등급분류 회차 중 하나를 대표로 쓰고, 어느 회차 기준인지 작품 페이지에 적습니다. 결말 분위기는 공식 자료가 없어 다루지 않습니다.
-- 새로 순위에 든 작품은 `scripts/fetch-ratings.mjs`가 [영등위 공식 API](https://www.data.go.kr/data/15127668/openapi.do)로 채웁니다(선택, `KMRB_API_KEY`).
+- 〈이터널 선샤인〉처럼 등급만 있고 항목별 수위가 공개되지 않은 옛 작품은 값을 지어내지 않고 "확인 필요"로 두며, 무엇을 먼저 볼지 적습니다. 재개봉 때 다시 심의받은 작품은 그 자료를 씁니다(중경삼림 2021).
+- TV 애니는 회차 중 하나를 대표로 쓰고 작품 페이지에 적습니다. 새 작품은 `scripts/fetch-ratings.mjs`가 [영등위 공식 API](https://www.data.go.kr/data/15127668/openapi.do)로 채웁니다(선택, `KMRB_API_KEY`).
+- 429와 5xx는 기다렸다 다시 부르고, 실패하면 지난 자료를 지킵니다.
 
 ## 검색과 배포
 
-- 작품 `/m/`, 분야 `/c/`, 상황 `/with/`, 질문 `/q/`마다 정적 HTML을 만들고 title, description, og:image, JSON-LD(Movie, ItemList, BreadcrumbList), `sitemap.xml`, `feed.xml`(RSS)을 넣습니다.
-- 작품 페이지마다 GenRank 작품, 순위, 그 작품이 나온 질문의 원본 링크가 있습니다.
-- `.github/workflows/deploy.yml`이 월·화 오전에 새 주 자료를 받아 테스트와 빌드를 거쳐 `gh-pages` 브랜치에 올립니다. 키는 GitHub Secrets의 `GENRANK_API_KEY`에만 둡니다.
+- `scripts/build.mjs`가 작품 `/m/*`, 분야 `/c/*`, 질문 `/q/*`, 상황 `/with/*`, 지수 순위 `/awkward/`를 정적 HTML로 만듭니다. **페이지마다 title, description, og:title, og:description, og:image, canonical이 모두 다르고**, 공유 이미지는 `scripts/og.mjs`가 작품 이름과 지수를 넣어 한 장씩 그립니다. `npm test`가 전체 페이지를 열어 겹치는 값이 없는지 확인합니다.
+- JSON-LD(Movie, ItemList, BreadcrumbList), `sitemap.xml`, `robots.txt`, `feed.xml`이 있고, 작품 페이지마다 GenRank 작품·순위·질문 원본 링크가 있습니다.
+- [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml)이 저장소에 있습니다. 월·화 10:17(한국 시간) cron으로 새 자료를 받아 테스트와 빌드를 거쳐 `gh-pages`에 올립니다. 키는 GitHub Secrets의 `GENRANK_API_KEY`에만 둡니다.
 
 기획·검수: 참가자 / AI 코딩 도구: Claude / 출처: GenRank.com

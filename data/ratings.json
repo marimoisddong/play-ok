@@ -7161,10 +7161,20 @@
   "중경삼림": {
    "grade": 15,
    "src": "kmrb",
-   "no": "2007-F494",
-   "date": "2007-11-26",
-   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=1506&mi=1090",
-   "name": "중경삼림"
+   "no": "2021-MF00133",
+   "date": "2021-01-18",
+   "url": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?category=MV&rcvNo=2238480&mi=1090",
+   "name": "중경삼림",
+   "axes": [
+    15,
+    12,
+    15,
+    0,
+    15,
+    15,
+    12
+   ],
+   "note": "2021년 재개봉판(중경삼림 리마스터링) 기준"
   },
   "쥘과-짐": {
    "grade": 15,
