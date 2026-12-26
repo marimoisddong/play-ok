@@ -16,7 +16,7 @@ const md = `<!-- facts:start -->
 ${row('썸남·썸녀', crush, TARGETS.crush)}
 ${row('혼자 밤에', alone, TARGETS.alone)}
 
-- 작품 ${W.length}편 중 등급 ${W.filter((w) => w.g != null).length}편, 항목별 수위 ${W.filter((w) => w.a).length}편을 확인했습니다. 못 찾은 작품은 분모에서 빼고 화면에 몇 편인지 적습니다.${d.answers ? `\n- AI 답변 ${d.answers.answers}개에 나온 작품 ${d.answers.works}편 중 ${d.answers.silent}편은 등급이나 수위 이야기가 없었습니다.` : ''}
+- 작품 ${W.length}편 중 등급 ${W.filter((w) => w.g != null).length}편, 항목별 수위 ${W.filter((w) => w.a).length}편을 확인했습니다. 못 찾은 작품은 분모에서 빼고 화면에 몇 편인지 적습니다.${d.answers ? `\n- AI 답변 ${d.answers.answers}개가 작품을 ${d.answers.works}번 추천하면서 **${d.answers.silent}번(${Math.floor(d.answers.silent / d.answers.works * 100)}%)**은 등급도 수위도 말하지 않았습니다. 답변 전체에서 한 번도 말하지 않은 것은 ${d.answers.quiet}개입니다. \`hasWarning()\`은 애매한 말도 언급으로 쳐서 비율이 부풀지 않게 합니다.` : ''}
 - 계산: \`src/view.js\`의 \`leadView()\`, \`src/core.js\`의 \`summarize()\`, \`sameGrade()\`, \`shiftRule()\`. AI 서비스끼리는 비교하지 않습니다. 이 단락은 \`scripts/readme.mjs\`가 자동으로 씁니다.
 <!-- facts:end -->`;
 const r = await readFile('README.md', 'utf8'); await writeFile('README.md', r.replace(/<!-- facts:start -->[\s\S]*<!-- facts:end -->/, () => md)); console.log('README 숫자를 다시 썼어요.');

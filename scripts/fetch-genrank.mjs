@@ -37,7 +37,7 @@ try {
   for (const q of questions.items) {
     const d = await get(`/questions/${encodeURIComponent(q.slug)}/results?language=ko`); if (d.week_start && d.week_start !== week) throw new Error(`${q.slug}: 측정 주가 달라요.`);
     const t = (d.responses || []).map((x) => x.response_text).filter(Boolean); if (!t.length) throw new Error(`${q.slug}: 답변이 비어 있어요.`);
-    const all = t.flatMap((x) => readAnswer(x, data)); texts.push(...t); items.push({ ...q, hidden: 0, text: d.question?.text || q.text, works: [...new Set(all.map((f) => f.slug).filter(Boolean))], unknown: new Set(all.filter((f) => !f.slug).map((f) => f.name)).size }); await sleep(GAP);
+    const all = t.flatMap((x) => readAnswer(x, data)); texts.push(...t); items.push({ ...q, hidden: 0, text: d.question?.text || q.text, works: [...new Set(all.map((f) => f.slug).filter(Boolean))], unknown: new Set(all.filter((f) => !f.slug).map((f) => f.name)).size, missing: [...new Set(all.filter((f) => !f.slug).map((f) => f.name))].slice(0, 40) }); await sleep(GAP);
   }
   await save('data/questions.json', { week, items }); await save('data/answers.json', { week, ...countAnswers(texts, data) }); console.log(`답변 ${texts.length}개 집계 저장`);
 } catch (e) { console.warn(`답변 집계는 지난 값을 유지해요. ${e.message}`); }
