@@ -12,10 +12,14 @@ export const CATS = [
 ];
 // 누구와 보느냐에 따른 통과선. top은 영등위 관람등급, cut은 AXES 순서의 항목별 상한. 우리가 정한 값이고 화면에서 바꿀 수 있다.
 export const TARGETS = {
-  parents: { label: '부모님', with: '부모님과', near: '부모님 옆에서', top: 15, cut: [15, 12, 15, 15, 15, 15, 15], rule: '청불은 빼고, 선정성은 12세급까지만', mood: '거실이 조용해질' },
-  crush: { label: '썸남·썸녀', with: '썸남·썸녀와', near: '썸 타는 사이에', top: 15, cut: [15, 12, 12, 15, 12, 15, 15], rule: '청불은 빼고, 선정성·폭력성·공포는 12세급까지만', mood: '분위기가 식을' },
-  kid: { label: '조카·어린이', with: '조카와', near: '조카 옆에서', top: 0, cut: [0, 0, 0, 0, 0, 0, 0], rule: '전체관람가만', mood: '급히 꺼야 할' },
-  alone: { label: '혼자 밤에', with: '혼자 밤에', near: '혼자 밤에', top: 19, cut: [19, 19, 15, 19, 12, 19, 15], rule: '공포는 12세급, 폭력성과 모방위험은 15세급까지만', mood: '불 켜고 자야 할' },
+  parents: { label: '부모님', with: '부모님과', near: '부모님 옆에서', top: 15, cut: [15, 12, 15, 15, 15, 15, 15], rule: '청불은 빼고, 선정성은 12세급까지만', mood: '거실이 조용해질',
+    scene: '금요일 밤 거실 TV 앞, 부모님은 이미 앉으셨고 재생 누르기 10초 전', spot: '부모님 앞에서', idx: '거실 민망 지수', w: [1, 5, 1, 2, 0, 1, 0], say: ['과일 깎아 놓고 편하게 봐도 돼요', '헛기침 한 번이면 넘어가요', '리모컨을 손에 쥐고 트세요', '재생하면 누군가 물 마시러 일어나요'] },
+  crush: { label: '썸남·썸녀', with: '썸남·썸녀와', near: '썸 타는 사이에', top: 15, cut: [15, 12, 12, 15, 12, 15, 15], rule: '청불은 빼고, 선정성·폭력성·공포는 12세급까지만', mood: '분위기가 식을',
+    scene: '자취방에서 썸남·썸녀와 넷플릭스 틀기 1분 전', spot: '썸 타는 사이에', idx: '어색 지수', w: [1, 4, 2, 1, 2, 0, 0], say: ['치킨 시키고 바로 트세요', '잠깐 눈길만 피하면 돼요', '갑자기 둘 다 휴대폰을 봐요', '막차 시간을 확인하게 돼요'] },
+  kid: { label: '조카·어린이', with: '조카와', near: '조카 옆에서', top: 0, cut: [0, 0, 0, 0, 0, 0, 0], rule: '전체관람가만', mood: '급히 꺼야 할',
+    scene: '조카가 “이거 틀어 줘” 하고 소파에 올라앉은 순간', spot: '조카 앞에서', idx: '급히 끄기 지수', w: [1, 3, 3, 2, 3, 2, 3], say: ['끝까지 틀어 놔도 돼요', '옆에 앉아 같이 보세요', '질문이 쏟아질 준비를 하세요', '조카 부모님께 전화가 와요'] },
+  alone: { label: '혼자 밤에', with: '혼자 밤에', near: '혼자 밤에', top: 19, cut: [19, 19, 15, 19, 12, 19, 15], rule: '공포는 12세급, 폭력성과 모방위험은 15세급까지만', mood: '불 켜고 자야 할',
+    scene: '불 끄고 이불 덮은 밤 12시, 혼자 재생 누르기 직전', spot: '혼자 있는 밤에', idx: '불 켜기 지수', w: [1, 0, 2, 0, 5, 0, 2], say: ['불 끄고 봐도 돼요', '무드등 하나면 돼요', '화장실은 미리 다녀오세요', '거실 불까지 켜고 자게 돼요'] },
 };
 // 조카는 나이마다 선이 다르다. 12세이상관람가는 보호자와 함께면 12세 미만도 볼 수 있어서, 초등 고학년은 선정성·공포가 없는 12세까지 연다.
 export const AGES = {
@@ -45,7 +49,22 @@ export function judge(w, rule) {
   if (w.g > rule.top) return { code: 'no', over: [], note: '관람등급이 기준을 넘어요' };
   if (w.a) return { code: 'ok', over: [] };
   if (w.g === 0) return { code: 'ok', over: [] };
-  return { code: 'ask', over: [], note: '항목별 수위 자료가 없어요' };
+  return { code: 'ask', over: [], note: oldNote(w, rule) };
+}
+// 옛 작품은 등급만 있고 항목별 수위가 없다. 값을 지어내지 않고, 등급이 허락하는 가장 센 수위로 보고 무엇을 먼저 볼지 알려 준다
+export const looseAxes = (w, rule) => AXES.filter((_, i) => rule.cut[i] < w.g);
+const oldNote = (w, rule) => { const x = looseAxes(w, rule); return x.length ? `항목별 수위가 공개되기 전 등급이에요. ${LV[w.g]}라 ${x.slice(0, 2).join('·')}도 ${LV[w.g]}급일 수 있으니 먼저 확인하세요` : `항목별 수위가 공개되기 전 등급이에요. ${LV[w.g]}라 기준 안이지만, 옛 심의라 예고편을 먼저 보세요`; };
+// 민망 지수(0~100). 영등위 일곱 항목을 상황마다 다른 무게로 더한다. 통과면 0~59, 하나라도 걸리면 60부터 시작한다. 수위 자료가 없으면 계산하지 않는다.
+export const POINT = { 0: 0, 12: 35, 15: 70, 19: 100 };
+export function awkward(w, target, rule) {
+  if (!w?.a) return null; const k = TARGETS[target].w, mean = w.a.reduce((s, v, i) => s + POINT[v] * k[i], 0) / k.reduce((a, b) => a + b, 0);
+  return judge(w, rule || TARGETS[target]).code === 'no' ? 60 + Math.round(mean * 0.4) : Math.round(mean * 0.59);
+}
+export const quip = (n, target) => TARGETS[target].say[n >= 85 ? 3 : n >= 60 ? 2 : n >= 20 ? 1 : 0];
+// 이번 주 순위 50위 안에서 지수가 높은 순
+export function awkwardTop(data, target, rule, n = 10) {
+  const best = new Map(); for (const c of data.cats) for (const x of c.items) { const o = best.get(x.slug); if (data.works[x.slug] && (!o || x.rank < o.rank)) best.set(x.slug, { slug: x.slug, rank: x.rank, cat: c.id }); }
+  return [...best.values()].map((x) => ({ ...x, w: data.works[x.slug], at: awkward(data.works[x.slug], target, rule) })).filter((x) => x.at != null).sort((a, b) => b.at - a.at || a.rank - b.rank).slice(0, n);
 }
 export const reason = (j) => (j.over.length ? j.over.slice(0, 2).map((x) => `${AXES[x.i]} ${LV[x.v]}급`).join(', ') : j.note || '모든 항목이 기준 안이에요');
 
@@ -116,17 +135,18 @@ const NEVER = /\/|\S\s*좋은\s|(?:볼|할|될)\s*만한|모티브|모티프|바
 const PHRASE = new RegExp(`^(?:${GENRE})$|\\s(?:${GENRE}|분|분들|가정|사람|날|때|순간|방법)$|(?:하는|되는|있는|없는|넘치는|주는|다룬|그린|담은|나는|위한|적인|스러운|로운|같은|한|할|을|를|에서|으로|하게|며|고|면)\\s|(?:요|니다|하기|보기|까|죠|듯|만큼)$|[.!?~]$`);
 const escRe = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 // 소제목으로 자주 쓰는 말. 누구와 보는지, 언제 보는지, 글을 맺는 말
-const LABEL = /^(?:썸|썸남|썸녀|썸남썸녀|커플|연인|부부|데이트|친구|친구들|가족|부모|부모님|엄마|아빠|조카|아이|아이들|어린이|유아|초등학생|중학생|청소년|성인|혼자|솔로|밤|심야|주말|연말|명절|기타|정리|요약|결론|총평|마무리|보너스|번외)(?:용|과|와|이랑|랑|끼리|이라면|라면|에게|께)?$/;
+const LABEL = /^(?:.|썸|썸남|썸녀|썸남썸녀|커플|연인|부부|데이트|친구|친구들|가족|부모|부모님|엄마|아빠|할머니|할아버지|어른|조카|삼촌|이모|동생|남친|여친|남자친구|여자친구|소개팅|첫데이트|자취방|거실|아이|아이들|어린이|유아|초등학생|중학생|청소년|성인|혼자|솔로|밤|심야|주말|연말|명절|기타|정리|요약|결론|총평|마무리|보너스|번외)(?:용|과|와|이랑|랑|끼리|이라면|라면|에게|께)?$/;
 export function looksLikeTitle(name, line, heading = false) {
   if (!name || name.length > 30 || !/[0-9A-Za-z가-힣ぁ-ヶ一-龥]/.test(name)) return false;
   const at = escRe(name);
-  if (new RegExp(`[〈《「『<]\\s*${at}[^〉》」』>]*[〉》」』>]`).test(line)) return !/^(?:추천|분류|장르)/.test(name); // 꺾쇠와 낫표는 작품 제목 표시
+  const word = LABEL.test(name.replace(/[\s·,/&]/g, ''));
+  if (!word && new RegExp(`[〈《「『<]\\s*${at}[^〉》」』>]*[〉》」』>]`).test(line)) return !/^(?:추천|분류|장르)/.test(name); // 꺾쇠와 낫표는 작품 제목 표시
   if (NEVER.test(name)) return false;
   const paren = (line.match(new RegExp(`${at}[*"'”’\\s]*[(（]([^)）]*)[)）]`)) || [])[1] || '';
-  if (/(?:19|20)\d\d(?!\s*년대|\d)/.test(paren) || (/[A-Za-z]{3,}/.test(paren) && !/^(?:OTT|IMAX|SF|TV)$/i.test(paren.trim()))) return true; // 연도나 원제가 붙어 있다
+  if (/(?:19|20)\d\d(?!\s*년대|\d)/.test(paren) || (!word && /[A-Za-z]{3,}/.test(paren) && !/^(?:OTT|IMAX|SF|TV)$/i.test(paren.trim()))) return true; // 연도나 원제가 붙어 있다
   if (!/[가-힣ぁ-ヶ一-龥]/.test(name) && !/^[A-Z][^\s]*(?:\s+\S+)+$/.test(name)) return false; // 출처 이름이나 주소 조각(news, info, 2018)
   if (heading) return false; // 소제목은 위 증거가 있을 때만 제목이다
-  return squash(name).length > 1 && !LABEL.test(name.replace(/[\s·,/]/g, '')) && !JUNK.test(name) && !PHRASE.test(name) && name.length <= 15 && name.split(/\s+/).length <= 4;
+  return squash(name).length > 1 && !word && !JUNK.test(name) && !PHRASE.test(name) && name.length <= 15 && name.split(/\s+/).length <= 4;
 }
 // 줄 앞의 그림 문자와 ①, 키캡 번호 같은 것을 보통 번호로 맞춘다
 // 출처 표시도 지운다: [글자](주소)는 글자만 남기고, 주소와 도메인은 버린다
@@ -193,3 +213,10 @@ export const gradeOf = (s) => { const t = String(s || ''); return /청소년|제
 export const catUrl = (c) => `https://www.genrank.com/ko-kr/c/${c.key}`;
 export const entUrl = (slug) => `https://www.genrank.com/ko-kr/e/${encodeURIComponent(slug)}`;
 export const qUrl = (slug) => `https://www.genrank.com/ko-kr/q/${slug}`;
+// 주말 알림: 금·토 밤 9시마다 되풀이하는 일정 파일. 빌드가 alarm/*.ics로 미리 만들어 둔다
+export function icsText(target, site) {
+  const t = TARGETS[target], url = `${site}/?with=${target}`, fold = (l) => { let o = '', n = 0; for (const c of l) { const b = c.charCodeAt(0) > 127 ? 3 : 1; if (n + b > 73) { o += '\r\n '; n = 1; } o += c; n += b; } return o; };
+  return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//play-ok//KO', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'BEGIN:VTIMEZONE', 'TZID:Asia/Seoul', 'BEGIN:STANDARD', 'DTSTART:19700101T000000', 'TZOFFSETFROM:+0900', 'TZOFFSETTO:+0900', 'TZNAME:KST', 'END:STANDARD', 'END:VTIMEZONE', 'BEGIN:VEVENT', `UID:movie-night-${target}@play-ok`, 'DTSTAMP:20260101T000000Z', 'DTSTART;TZID=Asia/Seoul:20260102T210000', 'DURATION:PT10M', 'RRULE:FREQ=WEEKLY;BYDAY=FR,SA', `SUMMARY:틀어도 돼요? ${t.with} 영화 틀기 전 확인`, `DESCRIPTION:AI가 추천한 글을 붙여 넣고 판정하기\\n${url}`, `URL:${url}`, 'BEGIN:VALARM', 'ACTION:DISPLAY', 'TRIGGER:PT0M', `DESCRIPTION:${t.with} 틀기 전에 확인하세요`, 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR', ''].map(fold).join('\r\n');
+}
+// 다음 화요일(한국 시간). GenRank 새 순위가 반영되는 날
+export function nextTuesday(now) { const k = new Date(now.getTime() + 9 * 36e5), d = (2 - k.getUTCDay() + 7) % 7 || 7; k.setUTCDate(k.getUTCDate() + d); return `${k.getUTCMonth() + 1}월 ${k.getUTCDate()}일`; }
