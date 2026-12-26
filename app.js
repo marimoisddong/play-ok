@@ -1,9 +1,9 @@
 import { CATS, TARGETS, AGES, ruleOf, encodeCut, decodeCut, readAnswer } from './core.js';
-import { factView, leadView, rankList, gradeGap, questionView, resultView, rulesView, errorView, ticketSvg } from './view.js';
+import { factView, leadView, screenView, moversView, rankList, gradeGap, questionView, resultView, rulesView, errorView, ticketSvg } from './view.js';
 
 const $ = (s) => document.querySelector(s);
 const ROOT = document.documentElement.dataset.root || './';
-const st = { root: ROOT, with: document.documentElement.dataset.with || 'kid', age: 'little', cat: document.documentElement.dataset.cat || 'korean', cut: null, more: false, found: null, shared: false };
+const st = { root: ROOT, with: document.documentElement.dataset.with || 'parents', age: 'little', cat: document.documentElement.dataset.cat || 'korean', cut: null, more: false, found: null, shared: false };
 let data = null, timer;
 function toast(m) { const t = $('#toast'); t.textContent = m; t.classList.add('on'); clearTimeout(timer); timer = setTimeout(() => t.classList.remove('on'), 2600); }
 function query() {
@@ -13,8 +13,9 @@ function query() {
 }
 function render() {
   if (!data) return;
+  $('#screen').innerHTML = screenView(st, data); $('#move').innerHTML = moversView(st, data);
   $('#lead').innerHTML = leadView(st, data); $('#ages').hidden = st.with !== 'kid'; document.querySelectorAll('[name=age]').forEach((r) => { r.checked = r.value === st.age; });
-  $('#fact').innerHTML = factView(st, data); $('#ranks').innerHTML = rankList(st, data); $('#gap').innerHTML = gradeGap(st, data); $('#qs').innerHTML = questionView(st, data); $('#cuts').innerHTML = rulesView(st);
+  $('#fact').innerHTML = factView(st, data); $('#ranks').innerHTML = rankList(st, data); $('#gap').innerHTML = gradeGap(st, data); $('#gapfold').hidden = !$('#gap').innerHTML; $('#qs').innerHTML = questionView(st, data); $('#cuts').innerHTML = rulesView(st);
   $('#result').hidden = !st.found; $('#result').innerHTML = st.found ? resultView(st, data) : '';
   document.querySelectorAll('[name=with]').forEach((r) => { r.checked = r.value === st.with; });
   try { history.replaceState(null, '', query() + location.hash); } catch { /* 파일로 연 미리보기 */ }
@@ -42,7 +43,7 @@ let pending = false;
 function run() {
   const t = $('#text').value.trim(); if (!t) { $('#text').focus(); return toast('AI가 추천한 글을 먼저 붙여 넣어 주세요.'); }
   if (!data) { pending = true; return toast('작품 자료를 불러온 뒤 바로 판정할게요.'); }
-  st.found = readAnswer(t, data); st.shared = false; render(); $('#text').blur(); $('#result').scrollIntoView();
+  st.found = readAnswer(t, data); st.shared = false; st.play = true; render(); st.play = false; $('#text').blur(); $('#result').scrollIntoView();
 }
 async function copy(text, ok) {
   try { await navigator.clipboard.writeText(text); toast(ok); } catch { const t = document.createElement('textarea'); t.value = text; document.body.append(t); t.select(); const d = document.execCommand('copy'); t.remove(); toast(d ? ok : '복사하지 못했어요. 주소창의 링크를 복사해 주세요.'); }
