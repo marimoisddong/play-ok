@@ -1,14 +1,14 @@
 {
  "week": "2026-12-20",
- "rule": 2,
+ "rule": 3,
  "answers": 42,
  "quiet": 26,
- "works": 329,
- "silent": 312,
+ "works": 276,
+ "silent": 251,
  "danger": {
   "parents": 22,
-  "crush": 39,
-  "kid": 178,
+  "crush": 40,
+  "kid": 182,
   "alone": 19
  }
 }
