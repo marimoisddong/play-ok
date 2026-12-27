@@ -1,9 +1,9 @@
 import { CATS, TARGETS, AGES, ruleOf, judge, encodeCut, decodeCut, readAnswer, exampleText } from './core.js';
-import { factView, leadView, statView, topView, twistView, boxView, shareLine, sofaSvg, moversView, rankList, gradeGap, questionView, resultView, rulesView, errorView, ticketSvg } from './view.js';
+import { factView, leadView, statView, twistView, boxView, shareLine, simView, demoView, exitView, quizView, sofaSvg, moversView, rankList, gradeGap, questionView, resultView, rulesView, errorView, ticketSvg } from './view.js';
 
 const $ = (s) => document.querySelector(s);
 const ROOT = document.documentElement.dataset.root || './';
-const st = { root: ROOT, with: document.documentElement.dataset.with || 'parents', age: 'little', cat: document.documentElement.dataset.cat || 'korean', cut: null, more: false, found: null, shared: false };
+const st = { root: ROOT, with: document.documentElement.dataset.with || 'parents', age: 'little', cat: document.documentElement.dataset.cat || 'korean', cut: null, more: false, found: null, shared: false, sim: null, phase: 2 };
 let data = null, timer;
 function toast(m) { const t = $('#toast'); t.textContent = m; t.classList.add('on'); clearTimeout(timer); timer = setTimeout(() => t.classList.remove('on'), 2600); }
 function query() {
@@ -13,7 +13,7 @@ function query() {
 }
 function render() {
   if (!data) return;
-  $('#scene').textContent = TARGETS[st.with].scene; $('#sofa').innerHTML = sofaSvg(st.with); $('#stat').innerHTML = statView(st, data); $('#top').innerHTML = topView(st, data); $('#twist').innerHTML = twistView(st, data); drawBox(); $('#move').innerHTML = moversView(st, data);
+  $('#scene').textContent = TARGETS[st.with].scene; $('#sofa').innerHTML = sofaSvg(st.with); $('#stat').innerHTML = statView(st, data); $('#exit').innerHTML = exitView(st, data); drawQuiz(); $('#sim').hidden = Boolean(st.found); $('#sim').innerHTML = st.found ? '' : demoView(st, data, null, 2); $('#twist').innerHTML = twistView(st, data); drawBox(); $('#move').innerHTML = moversView(st, data);
   $('#lead').innerHTML = leadView(st, data); $('#ages').hidden = st.with !== 'kid'; document.querySelectorAll('[name=age]').forEach((r) => { r.checked = r.value === st.age; });
   $('#fact').innerHTML = factView(st, data); $('#ranks').innerHTML = rankList(st, data); $('#gap').innerHTML = gradeGap(st, data); $('#gapfold').hidden = !$('#gap').innerHTML; $('#qs').innerHTML = questionView(st, data); $('#cuts').innerHTML = rulesView(st);
   $('#result').hidden = !st.found; $('#result').innerHTML = st.found ? resultView(st, data) : '';
@@ -26,6 +26,23 @@ const store = (k, v) => { try { if (v === undefined) return JSON.parse(localStor
 const getBox = () => { const b = store(KEY) || mem; return Array.isArray(b) ? b.filter((x) => x && typeof x.s === 'string' && Object.hasOwn(TARGETS, x.w || '')) : []; };
 const setBox = (b) => { mem = b.slice(0, 60); store(KEY, mem); drawBox(); };
 function drawBox() { const b = getBox(); $('#boxn').textContent = b.length; $('#boxlink').classList.toggle('has', b.length > 0); if (data) $('#box').innerHTML = boxView(st, data, b, new Date()); }
+const QUIZ = 'play-ok:quiz'; let memQuiz = {};
+const getQuiz = () => { const q = store(QUIZ) || memQuiz; return q && typeof q === 'object' && !Array.isArray(q) ? q : {}; };
+function drawQuiz() { $('#quiz').innerHTML = quizView(st, data, getQuiz(), new Date()); }
+// 같은 뼈대의 두 그림을 겹쳐 속성만 바꾼다. 그래야 소파 사람들이 순간 이동하지 않고 움직인다
+function morph(a, b) {
+  if (a.nodeType === 3 && b.nodeType === 3) { if (a.data !== b.data) a.data = b.data; return; }
+  if (a.nodeName !== b.nodeName || a.childNodes.length !== b.childNodes.length) { a.replaceWith(b.cloneNode(true)); return; }
+  for (const { name, value } of [...(b.attributes || [])]) if (a.getAttribute(name) !== value) a.setAttribute(name, value);
+  for (const { name } of [...(a.attributes || [])]) if (!b.hasAttribute(name)) a.removeAttribute(name);
+  const kids = [...b.childNodes]; [...a.childNodes].forEach((c, i) => morph(c, kids[i]));
+}
+let reel = [];
+function toPhase(el, phase, slug = el.dataset.slug) {
+  const films = [...el.querySelectorAll('[data-film] option')].map((o) => o.value), t = document.createElement('template'); t.innerHTML = simView(st, data, { slug, phase, films });
+  if (st.found) { st.phase = phase; st.sim = slug; } const next = t.content.firstElementChild; if (slug !== el.dataset.slug) { el.replaceWith(next); return next; } morph(el, next); return el;
+}
+function roll(el, wait = 0) { reel.forEach(clearTimeout); if (matchMedia('(prefers-reduced-motion:reduce)').matches) { toPhase(el, 2); return; } toPhase(el, 0); reel = [1, 2].map((p) => setTimeout(() => { if (el.isConnected) toPhase(el, p); }, wait + p * 1500)); }
 async function load() {
   if (window.__DATA__) return window.__DATA__;
   const ac = new AbortController(); const t = setTimeout(() => ac.abort(), 8000);
@@ -50,13 +67,16 @@ let pending = false;
 function run() {
   const t = $('#text').value.trim(); if (!t) { $('#text').focus(); return toast('AI가 추천한 글을 먼저 붙여 넣어 주세요.'); }
   if (!data) { pending = true; return toast('작품 자료를 불러온 뒤 바로 판정할게요.'); }
-  st.found = readAnswer(t, data); st.shared = false; st.play = true; render(); st.play = false; $('#text').blur(); $('#result').scrollIntoView();
+  st.found = readAnswer(t, data); st.shared = false; st.sim = null; st.phase = 2; st.play = true; render(); st.play = false; $('#text').blur(); $('#result').scrollIntoView(); const s = $('#result .sim'); if (s) roll(s, 1500);
 }
 async function copy(text, ok) {
   try { await navigator.clipboard.writeText(text); toast(ok); } catch { const t = document.createElement('textarea'); t.value = text; document.body.append(t); t.select(); const d = document.execCommand('copy'); t.remove(); toast(d ? ok : '복사하지 못했어요. 주소창의 링크를 복사해 주세요.'); }
 }
 const shareUrl = () => { const base = document.querySelector('link[rel=canonical]')?.href; const here = /^https?:/.test(location.href) ? location.origin + location.pathname : base; return `${here}${query()}`; };
 const actions = {
+  phase(el) { reel.forEach(clearTimeout); toPhase(el.closest('.sim'), +el.dataset.to); },
+  replay(el) { const s = el.closest('.sim'); s.scrollIntoView(); roll(s); },
+  guess(el) { const q = getQuiz(), i = [...document.querySelectorAll('#quiz li')].indexOf(el.closest('li')); q[data.week] = { ...q[data.week], [el.dataset.slug]: el.dataset.say }; memQuiz = q; store(QUIZ, q); drawQuiz(); $(`#quiz li:nth-child(${i + 1}) a`).focus(); },
   more() { st.more = true; render(); $('#ranks li:nth-child(11) a')?.focus(); },
   uncut() { st.cut = null; render(); $('#cuts select').focus(); },
   retry() { $('#result').innerHTML = '<p class="hint" role="status">다시 불러오는 중이에요.</p>'; start(); },
@@ -78,9 +98,10 @@ const actions = {
 };
 document.addEventListener('click', (e) => { const b = e.target.closest('[data-act]'); if (b) actions[b.dataset.act]?.(b); });
 document.addEventListener('change', (e) => {
-  if (e.target.name === 'with') { st.with = e.target.value; st.cut = null; render(); }
+  if (e.target.name === 'with') { st.with = e.target.value; st.cut = null; reel.forEach(clearTimeout); render(); }
   if (e.target.name === 'age') { st.age = e.target.value; st.cut = null; render(); }
   if (e.target.id === 'cat') { st.cat = e.target.value; st.more = false; render(); $('#cat').focus(); }
+  if (e.target.matches('[data-film]')) { const s = toPhase(e.target.closest('.sim'), 2, e.target.value); s.querySelector('[data-film]').focus(); }
   if (e.target.dataset.cut) { const r = ruleOf(st.with, st.cut, st.age); const c = [r.top, ...r.cut]; c[+e.target.dataset.cut] = +e.target.value; st.cut = c; render(); $(`[data-cut="${e.target.dataset.cut}"]`).focus(); }
 });
 $('#ask').addEventListener('submit', (e) => { e.preventDefault(); run(); });
