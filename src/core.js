@@ -201,6 +201,8 @@ export function exampleText(data) {
 }
 export const levelText = (w, short = false) => (w?.a ? (short ? [1, 2, 4] : w.a.map((_, i) => i)).map((i) => `${AXES[i]} ${LV[w.a[i]]}${w.a[i] === 19 ? '' : '급'}`).join(' · ') : w?.g == null ? '등급과 수위 자료 없음' : '항목별 수위 자료 없음');
 // 실제 AI 답변 여러 개를 읽어 개수만 남긴다 (원문은 저장하지 않는다)
+// 질문마다 답변 몇 개 중 몇 개가 등급·수위를 한 번도 말하지 않았는지
+export const countQuiet = (texts) => ({ n: texts.length, quiet: texts.filter((t) => !hasWarning(t)).length });
 export function countAnswers(texts, data) {
   const out = { rule: 3, answers: 0, quiet: 0, works: 0, silent: 0, // quiet: 등급·수위를 한 번도 말하지 않은 답변
     danger: Object.fromEntries(Object.keys(TARGETS).map((k) => [k, 0])) };

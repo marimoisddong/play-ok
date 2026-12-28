@@ -1,9 +1,10 @@
 import { CATS, TARGETS, AGES, ruleOf, judge, encodeCut, decodeCut, readAnswer, exampleText } from './core.js';
-import { factView, leadView, statView, twistView, boxView, shareLine, simView, demoView, exitView, quizView, sofaSvg, moversView, rankList, gradeGap, questionView, resultView, rulesView, errorView, ticketSvg } from './view.js';
+import { SOUNDS, ROUNDS, firstSound, faceOf, nextStage } from './escape.js';
+import { escapeView, coverView, factView, rankList, firstView, nextView, inviteLine, quizView, boxView, resultView, rulesView, errorView, ticketSvg, shareLine, simView, sofaSvg } from './view.js';
 
 const $ = (s) => document.querySelector(s);
 const ROOT = document.documentElement.dataset.root || './';
-const st = { root: ROOT, with: document.documentElement.dataset.with || 'parents', age: 'little', cat: document.documentElement.dataset.cat || 'korean', cut: null, more: false, found: null, shared: false, sim: null, phase: 2 };
+const st = { root: ROOT, with: document.documentElement.dataset.with || 'parents', age: 'little', cat: document.documentElement.dataset.cat || 'korean', cut: null, more: false, found: null, shared: false, sim: null, phase: 2, sound: null, cover: 'picks', src: null, pick: null };
 let data = null, timer;
 function toast(m) { const t = $('#toast'); t.textContent = m; t.classList.add('on'); clearTimeout(timer); timer = setTimeout(() => t.classList.remove('on'), 2600); }
 function query() {
@@ -13,9 +14,9 @@ function query() {
 }
 function render() {
   if (!data) return;
-  $('#scene').textContent = TARGETS[st.with].scene; $('#sofa').innerHTML = sofaSvg(st.with); $('#stat').innerHTML = statView(st, data); $('#exit').innerHTML = exitView(st, data); drawQuiz(); $('#sim').hidden = Boolean(st.found); $('#sim').innerHTML = st.found ? '' : demoView(st, data, null, 2); $('#twist').innerHTML = twistView(st, data); drawBox(); $('#move').innerHTML = moversView(st, data);
-  $('#lead').innerHTML = leadView(st, data); $('#ages').hidden = st.with !== 'kid'; document.querySelectorAll('[name=age]').forEach((r) => { r.checked = r.value === st.age; });
-  $('#fact').innerHTML = factView(st, data); $('#ranks').innerHTML = rankList(st, data); $('#gap').innerHTML = gradeGap(st, data); $('#gapfold').hidden = !$('#gap').innerHTML; $('#qs').innerHTML = questionView(st, data); $('#cuts').innerHTML = rulesView(st);
+  $('#scene').textContent = TARGETS[st.with].scene; $('#sofa').innerHTML = sofaSvg(st.with); $('#first').innerHTML = firstView(st, data); drawEscape();  drawBox(); drawQuiz();
+  $('#ages').hidden = st.with !== 'kid'; document.querySelectorAll('[name=age]').forEach((r) => { r.checked = r.value === st.age; });
+  $('#fact').innerHTML = factView(st, data); $('#ranks').innerHTML = rankList(st, data); $('#cuts').innerHTML = rulesView(st);
   $('#result').hidden = !st.found; $('#result').innerHTML = st.found ? resultView(st, data) : '';
   document.querySelectorAll('[name=with]').forEach((r) => { r.checked = r.value === st.with; });
   try { history.replaceState(null, '', query() + location.hash); } catch { /* 파일로 연 미리보기 */ }
@@ -28,6 +29,7 @@ const setBox = (b) => { mem = b.slice(0, 60); store(KEY, mem); drawBox(); };
 function drawBox() { const b = getBox(); $('#boxn').textContent = b.length; $('#boxlink').classList.toggle('has', b.length > 0); if (data) $('#box').innerHTML = boxView(st, data, b, new Date()); }
 const QUIZ = 'play-ok:quiz'; let memQuiz = {};
 const getQuiz = () => { const q = store(QUIZ) || memQuiz; return q && typeof q === 'object' && !Array.isArray(q) ? q : {}; };
+function drawEscape() { const open = $('#escape details')?.open; $('#escape').innerHTML = escapeView(st, data, +store(ESC) || 0); if (open) $('#escape details').open = true; }
 function drawQuiz() { $('#quiz').innerHTML = quizView(st, data, getQuiz(), new Date()); }
 // 같은 뼈대의 두 그림을 겹쳐 속성만 바꾼다. 그래야 소파 사람들이 순간 이동하지 않고 움직인다
 function morph(a, b) {
@@ -37,6 +39,30 @@ function morph(a, b) {
   for (const { name } of [...(a.attributes || [])]) if (!b.hasAttribute(name)) a.removeAttribute(name);
   const kids = [...b.childNodes]; [...a.childNodes].forEach((c, i) => morph(c, kids[i]));
 }
+// ---- 폰 뒤집기 탈출
+const ESC = 'play-ok:escape'; let audio = null, live = null;
+const soundKey = () => st.sound || firstSound(st.with);
+function wakeAudio() { try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; audio ||= new (window.AudioContext || window.webkitAudioContext)(); audio.resume(); } catch { audio = null; } }
+function ring(rounds = 1) { // 음표를 미리 예약해 두면 화면이 느려져도 박자가 흔들리지 않는다
+  if (!audio) return () => {}; const s = SOUNDS[soundKey()], out = audio.createGain(), t0 = audio.currentTime + 0.03; out.gain.value = 0.9; out.connect(audio.destination);
+  const all = []; for (let k = 0; k < rounds; k++) for (const n of s.notes) { const o = audio.createOscillator(), g = audio.createGain(), at = t0 + k * s.every + n.at; o.type = n.wave; o.frequency.setValueAtTime(n.f, at); if (n.to) o.frequency.exponentialRampToValueAtTime(n.to, at + n.len); g.gain.setValueAtTime(0.0001, at); g.gain.exponentialRampToValueAtTime(n.gain, at + 0.006); g.gain.exponentialRampToValueAtTime(0.0001, at + n.len); o.connect(g).connect(out); o.start(at); o.stop(at + n.len + 0.02); all.push(o); }
+  return () => { out.gain.value = 0; for (const o of all) { try { o.stop(); } catch { /* 이미 끝난 음 */ } } out.disconnect(); };
+}
+const lockScreen = async () => { try { if (live && document.visibilityState === 'visible') live.lock = await navigator.wakeLock.request('screen'); } catch { /* 지원하지 않으면 기기 설정을 따른다 */ } };
+function paintEscape() {
+  const d = $('#guard'), s = SOUNDS[soundKey()]; d.dataset.stage = live.stage; d.classList.toggle('tilt', live.sensor === true); $('#guard-text').innerHTML = { wait: '<b>화면이 위로 오게 두세요</b>폰이 위를 보면 준비가 끝나요', ready: `<b>탈출 대기 중</b>${live.sensor === false ? '이 기기는 뒤집기를 읽지 못해요. 아래 단추로 울리세요' : '민망한 장면이 오면 폰을 뒤집으세요'}`, ring: `<b>${s.word}</b>${s.excuse}`, cover: '' }[live.stage];
+  $('#guard-cover').innerHTML = live.stage === 'cover' ? coverView(st, data) : '';
+}
+function toStage(stage) {
+  if (!live || stage === live.stage) return; live.stage = stage;
+  if (stage === 'ready') navigator.vibrate?.(60);
+  if (stage === 'ring') { live.hush = ring(ROUNDS); store(ESC, (+store(ESC) || 0) + 1); }
+  if (stage === 'cover') live.hush?.();
+  paintEscape(); if (stage === 'cover') $('#guard-cover button, #guard [data-act=rearm]')?.focus();
+}
+function onTilt(e) { if (!live) return; const f = faceOf(e.beta, e.gamma); if (!f) return; if (!live.sensor) { if (live.stage === 'ready') live.stage = 'wait'; live.sensor = true; paintEscape(); } if (f !== live.face) { live.face = f; live.since = e.timeStamp; clearTimeout(live.hold); live.hold = setTimeout(() => toStage(nextStage(live.stage, f)), 220); } }
+function disarm() { if (!live) return; live.hush?.(); clearTimeout(live.hold); clearTimeout(live.probe); live.lock?.release?.().catch(() => {}); live = null; window.removeEventListener('deviceorientation', onTilt); drawEscape(); }
+document.addEventListener('visibilitychange', lockScreen); $('#guard').addEventListener('close', disarm);
 let reel = [];
 function toPhase(el, phase, slug = el.dataset.slug) {
   const films = [...el.querySelectorAll('[data-film] option')].map((o) => o.value), t = document.createElement('template'); t.innerHTML = simView(st, data, { slug, phase, films });
@@ -67,19 +93,33 @@ let pending = false;
 function run() {
   const t = $('#text').value.trim(); if (!t) { $('#text').focus(); return toast('AI가 추천한 글을 먼저 붙여 넣어 주세요.'); }
   if (!data) { pending = true; return toast('작품 자료를 불러온 뒤 바로 판정할게요.'); }
-  st.found = readAnswer(t, data); st.shared = false; st.sim = null; st.phase = 2; st.play = true; render(); st.play = false; $('#text').blur(); $('#result').scrollIntoView(); const s = $('#result .sim'); if (s) roll(s, 1500);
+  st.found = readAnswer(t, data); st.shared = false; st.src = null; st.pick = null; st.sim = null; st.phase = 2; st.play = true; render(); st.play = false; $('#text').blur(); $('#result').scrollIntoView();
 }
 async function copy(text, ok) {
   try { await navigator.clipboard.writeText(text); toast(ok); } catch { const t = document.createElement('textarea'); t.value = text; document.body.append(t); t.select(); const d = document.execCommand('copy'); t.remove(); toast(d ? ok : '복사하지 못했어요. 주소창의 링크를 복사해 주세요.'); }
 }
 const shareUrl = () => { const base = document.querySelector('link[rel=canonical]')?.href; const here = /^https?:/.test(location.href) ? location.origin + location.pathname : base; return `${here}${query()}`; };
 const actions = {
+  async arm() {
+    if (!data) return toast('작품 자료를 불러온 뒤에 쓸 수 있어요.'); wakeAudio(); reel.forEach(clearTimeout); let allowed = true; const D = window.DeviceOrientationEvent;
+    if (D?.requestPermission) { try { allowed = (await D.requestPermission()) === 'granted'; } catch { allowed = false; } }
+    live = { stage: 'wait', sensor: null, face: null }; $('#guard').showModal(); paintEscape(); lockScreen();
+    window.addEventListener('deviceorientation', onTilt); // 거절했으면 값이 오지 않고, 아래에서 단추로 바꾼다
+    live.probe = setTimeout(() => { if (live && !live.sensor) { live.sensor = false; live.stage = 'ready'; paintEscape(); } }, D && allowed ? 1200 : 0);
+  },
+  ringnow() { if (!live) return; toStage('ring'); live.hold = setTimeout(() => toStage('cover'), 2400); },
+  rearm() { if (!live) return; clearTimeout(live.hold); live.stage = live.sensor ? 'wait' : 'ready'; live.face = null; paintEscape(); },
+  leave() { $('#guard').close(); },
+  poweroff() { $('#guard-cover').innerHTML = coverView(st, data, true); $('#guard [data-act=rearm]').focus(); },
+  listen() { wakeAudio(); ring(1); toast(`${SOUNDS[soundKey()].word}. ${audio ? '안 들리면 무음을 풀어 주세요.' : '이 기기는 소리를 내지 못해요.'}`); },
   phase(el) { reel.forEach(clearTimeout); toPhase(el.closest('.sim'), +el.dataset.to); },
   replay(el) { const s = el.closest('.sim'); s.scrollIntoView(); roll(s); },
-  guess(el) { const q = getQuiz(), i = [...document.querySelectorAll('#quiz li')].indexOf(el.closest('li')); q[data.week] = { ...q[data.week], [el.dataset.slug]: el.dataset.say }; memQuiz = q; store(QUIZ, q); drawQuiz(); $(`#quiz li:nth-child(${i + 1}) a`).focus(); },
+  guess(el) { const q = getQuiz(), i = [...document.querySelectorAll('#quiz li')].indexOf(el.closest('li')); q[data.week] = { ...q[data.week], [el.dataset.slug]: el.dataset.say }; memQuiz = q; store(QUIZ, q); drawQuiz(); $(`#quiz li:nth-child(${i + 1}) a`)?.focus({ preventScroll: true }); },
   more() { st.more = true; render(); $('#ranks li:nth-child(11) a')?.focus(); },
   uncut() { st.cut = null; render(); $('#cuts select').focus(); },
   retry() { $('#result').innerHTML = '<p class="hint" role="status">다시 불러오는 중이에요.</p>'; start(); },
+  real() { if (!data) return toast('작품 자료를 불러온 뒤에 쓸 수 있어요.'); const rule = ruleOf(st.with, st.cut, st.age), bad = (x) => x.works.filter((slug) => judge(data.works[slug], rule).code === 'no').length, q = data.questions.filter((x) => x.with.includes(st.with)).sort((a, b) => bad(b) - bad(a))[0] || data.questions[0]; $('#text').value = ''; st.found = q.works.map((slug) => ({ slug })); st.src = q; st.shared = true; st.sim = null; st.pick = null; st.phase = 2; st.play = true; render(); st.play = false; $('#result').scrollIntoView(); },
+  async invite() { const text = inviteLine(st, data); if (navigator.share) { try { await navigator.share({ text }); return; } catch (e) { if (e.name === 'AbortError') return; } } copy(text, '보낼 말을 복사했어요. 단톡방에 붙여 넣으세요.'); },
   sample() { if (!data) return toast('작품 자료를 불러온 뒤에 쓸 수 있어요.'); $('#text').value = exampleText(data); run(); },
   reask() { copy($('#asktext').textContent, '문장을 복사했어요. 쓰는 AI에 붙여 넣어 보세요.'); },
   async share() { const text = shareLine(st, data), url = shareUrl(); if (navigator.share) { try { await navigator.share({ text, url }); return; } catch (e) { if (e.name === 'AbortError') return; } } copy(`${text}\n${url}`, '판정 문구와 링크를 복사했어요. 단톡방에 붙여 넣으세요.'); },
@@ -99,6 +139,9 @@ const actions = {
 document.addEventListener('click', (e) => { const b = e.target.closest('[data-act]'); if (b) actions[b.dataset.act]?.(b); });
 document.addEventListener('change', (e) => {
   if (e.target.name === 'with') { st.with = e.target.value; st.cut = null; reel.forEach(clearTimeout); render(); }
+  if (e.target.name === 'sound') { st.sound = e.target.value; wakeAudio(); ring(1); }
+  if (e.target.name === 'pick') { st.pick = e.target.value; $('#next').outerHTML = nextView(st, data); $('#next [name=pick]:checked').focus(); }
+  if (e.target.name === 'cover') st.cover = e.target.value;
   if (e.target.name === 'age') { st.age = e.target.value; st.cut = null; render(); }
   if (e.target.id === 'cat') { st.cat = e.target.value; st.more = false; render(); $('#cat').focus(); }
   if (e.target.matches('[data-film]')) { const s = toPhase(e.target.closest('.sim'), 2, e.target.value); s.querySelector('[data-film]').focus(); }
