@@ -1,14 +1,44 @@
 {
- "week": "2026-12-20",
+ "week": "2026-12-27",
  "rule": 3,
  "answers": 42,
- "quiet": 26,
- "works": 276,
- "silent": 251,
+ "quiet": 28,
+ "works": 281,
+ "silent": 258,
  "danger": {
-  "parents": 22,
-  "crush": 40,
-  "kid": 182,
-  "alone": 19
+  "parents": 16,
+  "crush": 34,
+  "kid": 168,
+  "alone": 12
+ },
+ "by": {
+  "film-korean-best-general-6": {
+   "n": 6,
+   "quiet": 0
+  },
+  "animated-movies-all-ages-ko": {
+   "n": 6,
+   "quiet": 4
+  },
+  "film-korean-best-general-3": {
+   "n": 6,
+   "quiet": 3
+  },
+  "film-hollywood-best-general-3": {
+   "n": 6,
+   "quiet": 5
+  },
+  "film-japanese-best-general-2": {
+   "n": 6,
+   "quiet": 5
+  },
+  "film-japanese-best-general": {
+   "n": 6,
+   "quiet": 5
+  },
+  "film-best-general": {
+   "n": 6,
+   "quiet": 6
+  }
  }
 }

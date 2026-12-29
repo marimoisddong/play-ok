@@ -11,15 +11,12 @@ const md = `<!-- facts:start -->
 
 ${agText}**AI에게 "${kid.text}"라고 물었더니, 판정할 수 있는 ${kn}편 중 ${kx}편이 전체관람가가 아니었습니다.** 초등 고학년 기준은 ${say(cnt(kid, AGES.upper))}, 중학생 기준은 ${say(cnt(kid, AGES.teen))}입니다.
 
-${big}**같은 15세 ${g.n}편 중 ${g.hot}편은 선정성도 15세급, ${g.calm}편은 12세급 이하입니다.** 영등위가 항목별로 매긴 값이라 우리 기준과 상관없는 사실이고, 부모님과 볼 때 등급 숫자만 믿으면 놓치는 부분입니다.
-
-- 작품 ${W.length}편 중 등급 ${W.filter((w) => w.g != null).length}편, 항목별 수위 ${W.filter((w) => w.a).length}편을 확인했습니다. 못 찾은 작품은 분모에서 빼고 화면에 몇 편인지 적습니다.${d.answers ? `\n- AI 답변 ${d.answers.answers}개가 작품을 ${d.answers.works}번 추천하면서 **${d.answers.silent}번(${Math.floor(d.answers.silent / d.answers.works * 100)}%)**은 등급도 수위도 말하지 않았습니다. 답변 전체에서 한 번도 말하지 않은 것은 ${d.answers.quiet}개입니다. \`hasWarning()\`은 애매한 말도 언급으로 쳐서 비율이 부풀지 않게 합니다.` : ''}
-- AI 서비스끼리는 비교하지 않습니다. 이 단락의 숫자는 \`scripts/readme.mjs\`가 자동으로 씁니다.
+${big}- 작품 ${W.length}편 중 등급 ${W.filter((w) => w.g != null).length}편, 항목별 수위 ${W.filter((w) => w.a).length}편을 확인했습니다. 못 찾은 작품은 분모에서 빼고 화면에 몇 편인지 적습니다.${d.answers ? `\n- AI 답변 ${d.answers.answers}개가 작품을 ${d.answers.works}번 추천하면서 **${d.answers.silent}번(${Math.floor(d.answers.silent / d.answers.works * 100)}%)**은 등급도 수위도 말하지 않았습니다. 답변 전체에서 한 번도 말하지 않은 것은 ${d.answers.quiet}개입니다. \`hasWarning()\`은 애매한 말도 언급으로 쳐서 비율이 부풀지 않게 합니다.` : ''} AI 서비스끼리는 비교하지 않습니다. 이 단락의 숫자는 \`scripts/readme.mjs\`가 자동으로 씁니다.
 <!-- facts:end -->`;
 // 맨 위 사례: '예시 글로 해 보기'와 같은 글을 실제 코드로 돌린 결과
 const ex = summarize(readAnswer(exampleText(d), d), d, TARGETS.parents), S = { ok: '통과', no: '걸림', ask: '확인 필요' };
 const demo = `<!-- case:start -->
-**돌려 본 사례(첫 화면의 "예시 글로 해 보기", 부모님 기준. AI 답변 모양으로 직접 쓴 글):** 추천 ${ex.n}편 모두 수위는 "모름" → 영등위 자료로 **걸림 ${ex.danger}편, 통과 ${ex.ok}편, 확인 필요 ${ex.ask}편**
+**돌려 본 사례("예시 글로 해 보기", 부모님 기준. AI 답변 모양으로 직접 쓴 글):** 추천 ${ex.n}편 모두 수위는 "모름" → 영등위 자료로 **걸림 ${ex.danger}편, 통과 ${ex.ok}편, 확인 필요 ${ex.ask}편**
 
 | 작품 | AI가 적은 수위 | 이 앱이 붙인 영등위 내용정보 | 판정 |
 |---|---|---|---|
