@@ -52,7 +52,7 @@ npm start                                    # http://localhost:4174
 | 확인할 것 | 코드와 동작 |
 |---|---|
 | 작품·분야 옆 GenRank 원본 링크 | `src/view.js`의 `srcLink()`: 카드와 순위 줄마다 `<a href="https://www.genrank.com/ko-kr/e/기생충">GenRank 원본</a>`, 분야는 `https://www.genrank.com/ko-kr/c/content-film-korean`, 질문은 `…/ko-kr/q/{slug}` |
-| 새 측정 주 자동 갱신 | [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) `cron: '17 1 * * 1,2'`: 월·화 10:17(한국 시간) API 호출 → 주차 비교 → `data/*.json` 저장 → 테스트 → 배포. API의 429·5xx는 기다렸다 다시 부르고, 실패하면 지난 자료를 지킴 |
+| 새 측정 주 자동 갱신 | [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) `cron: '17 1 * * 1,2'`: 월·화 10:17(한국 시간) API 호출 → 주차 비교([`scripts/week.mjs`](scripts/week.mjs)) → `data/*.json` 저장 → 테스트 → 배포. API의 429·5xx는 기다렸다 다시 부르고, 실패하면 지난 자료를 지킴 |
 | 느린 응답·오류·빈 결과 안내 | [`src/status.js`](src/status.js)가 입력칸 위 배너로 알림: 2.5초 넘으면 "응답이 느려요", 8초 시간 초과, 오프라인(연결되면 자동 재시도), 서버 오류 번호, 깨진 응답, 빈 자료에 "다시 불러오기". 저장본이 있으면 측정 주를 밝히고 그걸로 표시, 일부만 비면 그 분야 이름과 자리 안내 |
 
 <!-- case:start -->
@@ -96,5 +96,5 @@ npm start                                    # http://localhost:4174
 
 ## 검색과 배포
 
-- `scripts/build.mjs`가 위 주소를 모두 정적 HTML로 만들고, 공유 이미지는 `scripts/og.mjs`가 페이지마다 한 장씩 그립니다. `npm test`가 전체 페이지를 열어 title, description, og:title, og:description, og:image, canonical이 겹치지 않는지 확인합니다. JSON-LD(Movie, ItemList, HowTo, BreadcrumbList), `sitemap.xml`, `robots.txt`, `feed.xml`이 있고, 작품 페이지마다 GenRank 작품·순위·질문 원본 링크가 있습니다. API 키는 GitHub Secrets의 `GENRANK_API_KEY`에만 둡니다. 저장소와 화면에는 없습니다.
+- 주소와 페이지별 title·description·og 태그는 [`scripts/routes.mjs`](scripts/routes.mjs) 표에 있고, `scripts/build.mjs`가 그대로 정적 HTML을 만듭니다. 공유 이미지는 `scripts/og.mjs`가 페이지마다 한 장씩 그립니다. `npm test`가 전체 페이지를 열어 title, description, og:title, og:description, og:image, canonical이 겹치지 않는지 확인합니다. JSON-LD(Movie, ItemList, HowTo, BreadcrumbList), `sitemap.xml`, `robots.txt`, `feed.xml`이 있고, 작품 페이지마다 GenRank 작품·순위·질문 원본 링크가 있습니다. API 키는 GitHub Secrets의 `GENRANK_API_KEY`에만 둡니다. 저장소와 화면에는 없습니다.
 기획·검수: 참가자 / AI 코딩 도구: Claude / 출처: GenRank.com
